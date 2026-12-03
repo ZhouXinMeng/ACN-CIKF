@@ -1,0 +1,37 @@
+{
+  "canonical_runtime_pass": true,
+  "canonical_hashes": {
+    "split_manifest": "f64f1dce2b9f6344ecb39962d18f4bc47909188e403cc28ca4c3ba32aac84306",
+    "scaler": "008a496c1c683baece1ab4e9736c321e55c6c1cb6f73e5175175a4dacdabdb09",
+    "scaler_metadata": "f9d66afae6c0a4142a7f4b2e50321b744c96bc8090bac941164d051dd3e58169",
+    "feature_schema": "a8794672ca52a2a81813a579352ef3aeec4c49b204c7499990823a8f62ff50a7",
+    "station_order": "5dfa2bd21ef42dfe82a9b32b211f3974310110efcec6dc4a67a306fb08890e43"
+  },
+  "window_counts": {
+    "宜宾": {
+      "train": 5785,
+      "val": 673,
+      "test": 2161
+    },
+    "伦敦": {
+      "train": 5785,
+      "val": 673,
+      "test": 2161
+    },
+    "武汉": {
+      "train": 5784,
+      "val": 673,
+      "test": 2161
+    },
+    "北京": {
+      "train": 5785,
+      "val": 673,
+      "test": 2161
+    }
+  },
+  "window_counts_pass": true,
+  "scaler_fit_called": false,
+  "private_split_logic_called": false,
+  "beijing_test_loader_windows": 2161,
+  "beijing_test_metrics_computed": false
+}

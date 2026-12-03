@@ -1,0 +1,15 @@
+{
+  "core_module_name": "official FEPCross encoder aggregate embedding into FEPCross_combined momentum/GWN predictor",
+  "combined_calls": 3,
+  "backend_calls": 3,
+  "backend_embedding_shape": [
+    2,
+    35,
+    24,
+    128
+  ],
+  "backend_embedding_std": 0.6525699496269226,
+  "prediction_l1_change_when_core_zeroed": 0.3899269700050354,
+  "prediction_l2_change_when_core_zeroed": 0.4500223398208618,
+  "affects_prediction": true
+}
