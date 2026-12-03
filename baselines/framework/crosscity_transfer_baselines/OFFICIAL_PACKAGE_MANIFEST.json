@@ -1,0 +1,32 @@
+[
+  {
+    "model": "MTPB",
+    "archive": "MTPB-master.zip",
+    "archive_sha256": "e545baaba41530543e85e159af7fd5b880af2eb4f7b7f16c43c6b6dbbf2d9744",
+    "extracted_root": "_official/MTPB",
+    "python_file_count": 17,
+    "python_tree_sha256": "e8d6f1567ce911fc165fa016a91f0a740490110c114a42c7c2f60a3b4d01e1c5",
+    "entry_file": "datasets.py",
+    "entry_file_sha256": "7fa128e0cdd5ed5b0a9139028b2cea620fa6e485dad8aaa8891d8cdc12d75ac1"
+  },
+  {
+    "model": "FEPCross",
+    "archive": "FEPCross-master.zip",
+    "archive_sha256": "ccaa80bb1e942db26e59caa87416b3863f25d31f495b91426f859fabf27e2073",
+    "extracted_root": "_official/FEPCross",
+    "python_file_count": 13,
+    "python_tree_sha256": "df23dd304e8f12c2adb77033cfdb199652467057b89847d10179175bf59cc94b",
+    "entry_file": "dataset.py",
+    "entry_file_sha256": "d4f1b73a5af181e269c53651d84ecb75e45b2d5c70e4a124b11439769a28bea8"
+  },
+  {
+    "model": "ST-GFSL",
+    "archive": "ST-GFSL-main.zip",
+    "archive_sha256": "2fe89a8fdfd237d6103de276fc6b8dcc88fee154008aa1730e39f45239c7aec4",
+    "extracted_root": "_official/ST-GFSL",
+    "python_file_count": 6,
+    "python_tree_sha256": "dfd655b1a3496e0bf0cce2726d17f455ab2e35452ab822a411352a70d0a3ffc3",
+    "entry_file": "datasets.py",
+    "entry_file_sha256": "85b0ba31c2145ffbae8dd3876381fee5edf6b2af4a3c5a4f010e88ecc7c4ae0e"
+  }
+]
