@@ -1,0 +1,29 @@
+[Data] loading city datasets; no cross-city node padding is used
+[City:宜宾] nodes=5 train=5785 val=673 test=2161
+[City:伦敦] nodes=22 train=5785 val=673 test=2161
+[City:武汉] nodes=21 train=5784 val=673 test=2161
+[City:北京] nodes=35 train=5785 val=673 test=2161
+[Parameters] shared=70 city_private=['official_model.adaptive_embedding', 'official_model.node_emb']
+[Pretrain] epoch=1 source_val_aggregate=11.729048 city_vals={'宜宾': 11.848492798089627, '伦敦': 8.042983597844707, '武汉': 15.562199690366748}
+[Pretrain] epoch=2 source_val_aggregate=11.345642 city_vals={'宜宾': 11.497436812515598, '伦敦': 7.527078388350148, '武汉': 15.309900428352526}
+[Pretrain] epoch=3 source_val_aggregate=11.347875 city_vals={'宜宾': 11.694708312602843, '伦敦': 7.394443464491732, '武汉': 15.406985519545216}
+[Pretrain] epoch=4 source_val_aggregate=11.970183 city_vals={'宜宾': 12.147943910482557, '伦敦': 7.2223269928794736, '武汉': 16.901802944393072}
+[Pretrain] epoch=5 source_val_aggregate=11.939197 city_vals={'宜宾': 11.841430985732737, '伦敦': 7.322401902650831, '武汉': 16.799116528583315}
+[Pretrain] epoch=6 source_val_aggregate=12.191957 city_vals={'宜宾': 12.29589463555618, '伦敦': 7.241792080129592, '武汉': 17.35309735166371}
+[Pretrain] epoch=7 source_val_aggregate=12.206956 city_vals={'宜宾': 12.625080848342419, '伦敦': 7.30084098501333, '武汉': 17.247142018039018}
+[Pretrain] epoch=8 source_val_aggregate=12.432583 city_vals={'宜宾': 12.378948186163031, '伦敦': 7.253674872739885, '武汉': 17.870875498869445}
+[Pretrain] epoch=9 source_val_aggregate=12.249486 city_vals={'宜宾': 12.096373637399205, '伦敦': 7.1999783267946516, '武汉': 17.57590219914293}
+[Pretrain] epoch=10 source_val_aggregate=12.570559 city_vals={'宜宾': 11.967581570414165, '伦敦': 7.384276329142555, '武汉': 18.14737299540776}
+[Pretrain] epoch=11 source_val_aggregate=12.595505 city_vals={'宜宾': 12.408801543588623, '伦敦': 7.486122698167458, '武汉': 17.99264402517061}
+[Pretrain] epoch=12 source_val_aggregate=12.134358 city_vals={'宜宾': 12.095899984351238, '伦敦': 7.131718830403389, '武汉': 17.384375443253084}
+[Finetune] epoch=1 target_val_mae=27.055916
+[Finetune] epoch=2 target_val_mae=27.360365
+[Finetune] epoch=3 target_val_mae=29.163775
+[Finetune] epoch=4 target_val_mae=29.458327
+[Finetune] epoch=5 target_val_mae=30.384018
+[Finetune] epoch=6 target_val_mae=29.387465
+[Finetune] epoch=7 target_val_mae=29.446207
+[Finetune] epoch=8 target_val_mae=29.884512
+[Finetune] epoch=9 target_val_mae=29.671062
+[Finetune] epoch=10 target_val_mae=30.067885
+[Finetune] epoch=11 target_val_mae=29.790547

@@ -1,0 +1,27 @@
+{
+  "official_core_hash_unchanged": true,
+  "official_root": "E:\\周欣萌文件\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\候选新基线模型\\TransGTR-main",
+  "adapted_root": "E:\\周欣萌文件\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\候选新基线模型\\TransGTR_24h_adapted",
+  "canonical_runtime_pass": true,
+  "run_tag": "TRANSGTR24_FAIR_TRANSFER_PM10_O3_NO2_SEED2026",
+  "kernel_configuration": "K5-S2",
+  "real_24_hour_history_used": true,
+  "repeated_history_used": false,
+  "four_independent_pollutant_models": true,
+  "selected_pollutants": [
+    "PM10",
+    "O3",
+    "NO2"
+  ],
+  "teacher_epochs_requested": 50,
+  "source_epochs_requested": 50,
+  "target_epochs_requested": 50,
+  "early_stopping_metric": "Beijing validation R2",
+  "beijing_test_metrics_computed": true,
+  "graph_degenerate_batch_count": 3710,
+  "nan_or_inf_detected": false,
+  "can_restore_original_transgtr_accuracy": true,
+  "restore_evidence": "Official TransGTR source tree is not edited; original train_tsformer.py/train_distil.py/train_forecast.py remain runnable with original datasets and configs.",
+  "duration_seconds": 20264.912538528442,
+  "suitable_for_main_text_baseline": true
+}

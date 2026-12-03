@@ -1,0 +1,56 @@
+[
+  {
+    "model": "DASTNet",
+    "archive": "DASTNet_official.zip",
+    "archive_sha256": "1d391714171c28b44b2ce4190430c7f9c85c4b0440e531fd613fdf0e235f6e29",
+    "extracted_root": "_official/DASTNet",
+    "python_file_count": 6,
+    "source_tree_sha256": "17c4786b1a0ea63313260bb2453ed5c142e6066f775f688039ce8a421ef2ccae",
+    "modified": false
+  },
+  {
+    "model": "STONE",
+    "archive": "STONE_official.zip",
+    "archive_sha256": "ef7cc94666acb0d8a823e090f08c7eabab9568da9e143f6f9649b484e533dd68",
+    "extracted_root": "_official/STONE",
+    "python_file_count": 22,
+    "source_tree_sha256": "39932a0f47491636afd9a40c96e8072d6cee984cf9078f940f420c9f26a4e253",
+    "modified": false
+  },
+  {
+    "model": "TESTAM",
+    "archive": "TESTAM_official.zip",
+    "archive_sha256": "3c66095c506d739c53f7fea26055b0af564d00ef2526f745d7f7e9bb76ade293",
+    "extracted_root": "_official/TESTAM",
+    "python_file_count": 7,
+    "source_tree_sha256": "541d1774203a8d6c13310da0adcc4ccd27f8a85eab5f8efe300d7f67143973b8",
+    "modified": false
+  },
+  {
+    "model": "TimeFilter",
+    "archive": "TimeFilter_official.zip",
+    "archive_sha256": "787a4363060003225ab2f910dc02ae9f044a310b8de5bb2757b4918e1fbc13ac",
+    "extracted_root": "_official/TimeFilter",
+    "python_file_count": 28,
+    "source_tree_sha256": "6aa72753b2914f2609aead0d43be62ccff941a9ee37b7e5876eef1987cdab496",
+    "modified": false
+  },
+  {
+    "model": "TimeXer",
+    "archive": "TimeXer_official.zip",
+    "archive_sha256": "884740c91a264122cef580a4ae6363aa156efbc3d7b2f7d1772d4eb4ea30f65b",
+    "extracted_root": "_official/TimeXer",
+    "python_file_count": 63,
+    "source_tree_sha256": "9bd7bfd4aaa31b67a0889197a2edece44786402acedc40fd39d30dd8ec52571d",
+    "modified": false
+  },
+  {
+    "model": "TransGTR",
+    "archive": "TransGTR_official.zip",
+    "archive_sha256": "369fcd4654e1c340ccf718cfe23fc49b4924dc447fc5db6df11588aad1825905",
+    "extracted_root": "_official/TransGTR",
+    "python_file_count": 9,
+    "source_tree_sha256": "944614f7a16849a809854cb65503a58835f083e7032bf7b2d9109a4d5887a7cc",
+    "modified": false
+  }
+]

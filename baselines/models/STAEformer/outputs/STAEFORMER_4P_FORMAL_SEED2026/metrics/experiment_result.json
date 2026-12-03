@@ -1,0 +1,868 @@
+{
+  "train_validate_complete": true,
+  "model": "STAEformer",
+  "run_tag": "MERGE_CHECK",
+  "transfer_report": {
+    "loaded_shared_parameters": [
+      "official_model.attn_layers_s.0.attn.FC_K.bias",
+      "official_model.attn_layers_s.0.attn.FC_K.weight",
+      "official_model.attn_layers_s.0.attn.FC_Q.bias",
+      "official_model.attn_layers_s.0.attn.FC_Q.weight",
+      "official_model.attn_layers_s.0.attn.FC_V.bias",
+      "official_model.attn_layers_s.0.attn.FC_V.weight",
+      "official_model.attn_layers_s.0.attn.out_proj.bias",
+      "official_model.attn_layers_s.0.attn.out_proj.weight",
+      "official_model.attn_layers_s.0.feed_forward.0.bias",
+      "official_model.attn_layers_s.0.feed_forward.0.weight",
+      "official_model.attn_layers_s.0.feed_forward.2.bias",
+      "official_model.attn_layers_s.0.feed_forward.2.weight",
+      "official_model.attn_layers_s.0.ln1.bias",
+      "official_model.attn_layers_s.0.ln1.weight",
+      "official_model.attn_layers_s.0.ln2.bias",
+      "official_model.attn_layers_s.0.ln2.weight",
+      "official_model.attn_layers_s.1.attn.FC_K.bias",
+      "official_model.attn_layers_s.1.attn.FC_K.weight",
+      "official_model.attn_layers_s.1.attn.FC_Q.bias",
+      "official_model.attn_layers_s.1.attn.FC_Q.weight",
+      "official_model.attn_layers_s.1.attn.FC_V.bias",
+      "official_model.attn_layers_s.1.attn.FC_V.weight",
+      "official_model.attn_layers_s.1.attn.out_proj.bias",
+      "official_model.attn_layers_s.1.attn.out_proj.weight",
+      "official_model.attn_layers_s.1.feed_forward.0.bias",
+      "official_model.attn_layers_s.1.feed_forward.0.weight",
+      "official_model.attn_layers_s.1.feed_forward.2.bias",
+      "official_model.attn_layers_s.1.feed_forward.2.weight",
+      "official_model.attn_layers_s.1.ln1.bias",
+      "official_model.attn_layers_s.1.ln1.weight",
+      "official_model.attn_layers_s.1.ln2.bias",
+      "official_model.attn_layers_s.1.ln2.weight",
+      "official_model.attn_layers_t.0.attn.FC_K.bias",
+      "official_model.attn_layers_t.0.attn.FC_K.weight",
+      "official_model.attn_layers_t.0.attn.FC_Q.bias",
+      "official_model.attn_layers_t.0.attn.FC_Q.weight",
+      "official_model.attn_layers_t.0.attn.FC_V.bias",
+      "official_model.attn_layers_t.0.attn.FC_V.weight",
+      "official_model.attn_layers_t.0.attn.out_proj.bias",
+      "official_model.attn_layers_t.0.attn.out_proj.weight",
+      "official_model.attn_layers_t.0.feed_forward.0.bias",
+      "official_model.attn_layers_t.0.feed_forward.0.weight",
+      "official_model.attn_layers_t.0.feed_forward.2.bias",
+      "official_model.attn_layers_t.0.feed_forward.2.weight",
+      "official_model.attn_layers_t.0.ln1.bias",
+      "official_model.attn_layers_t.0.ln1.weight",
+      "official_model.attn_layers_t.0.ln2.bias",
+      "official_model.attn_layers_t.0.ln2.weight",
+      "official_model.attn_layers_t.1.attn.FC_K.bias",
+      "official_model.attn_layers_t.1.attn.FC_K.weight",
+      "official_model.attn_layers_t.1.attn.FC_Q.bias",
+      "official_model.attn_layers_t.1.attn.FC_Q.weight",
+      "official_model.attn_layers_t.1.attn.FC_V.bias",
+      "official_model.attn_layers_t.1.attn.FC_V.weight",
+      "official_model.attn_layers_t.1.attn.out_proj.bias",
+      "official_model.attn_layers_t.1.attn.out_proj.weight",
+      "official_model.attn_layers_t.1.feed_forward.0.bias",
+      "official_model.attn_layers_t.1.feed_forward.0.weight",
+      "official_model.attn_layers_t.1.feed_forward.2.bias",
+      "official_model.attn_layers_t.1.feed_forward.2.weight",
+      "official_model.attn_layers_t.1.ln1.bias",
+      "official_model.attn_layers_t.1.ln1.weight",
+      "official_model.attn_layers_t.1.ln2.bias",
+      "official_model.attn_layers_t.1.ln2.weight",
+      "official_model.dow_embedding.weight",
+      "official_model.input_proj.bias",
+      "official_model.input_proj.weight",
+      "official_model.output_proj.bias",
+      "official_model.output_proj.weight",
+      "official_model.tod_embedding.weight"
+    ],
+    "missing_keys": [],
+    "shape_mismatch_parameters": [],
+    "loaded_shared_parameter_count": 1631688,
+    "shared_parameters": [
+      "official_model.attn_layers_s.0.attn.FC_K.bias",
+      "official_model.attn_layers_s.0.attn.FC_K.weight",
+      "official_model.attn_layers_s.0.attn.FC_Q.bias",
+      "official_model.attn_layers_s.0.attn.FC_Q.weight",
+      "official_model.attn_layers_s.0.attn.FC_V.bias",
+      "official_model.attn_layers_s.0.attn.FC_V.weight",
+      "official_model.attn_layers_s.0.attn.out_proj.bias",
+      "official_model.attn_layers_s.0.attn.out_proj.weight",
+      "official_model.attn_layers_s.0.feed_forward.0.bias",
+      "official_model.attn_layers_s.0.feed_forward.0.weight",
+      "official_model.attn_layers_s.0.feed_forward.2.bias",
+      "official_model.attn_layers_s.0.feed_forward.2.weight",
+      "official_model.attn_layers_s.0.ln1.bias",
+      "official_model.attn_layers_s.0.ln1.weight",
+      "official_model.attn_layers_s.0.ln2.bias",
+      "official_model.attn_layers_s.0.ln2.weight",
+      "official_model.attn_layers_s.1.attn.FC_K.bias",
+      "official_model.attn_layers_s.1.attn.FC_K.weight",
+      "official_model.attn_layers_s.1.attn.FC_Q.bias",
+      "official_model.attn_layers_s.1.attn.FC_Q.weight",
+      "official_model.attn_layers_s.1.attn.FC_V.bias",
+      "official_model.attn_layers_s.1.attn.FC_V.weight",
+      "official_model.attn_layers_s.1.attn.out_proj.bias",
+      "official_model.attn_layers_s.1.attn.out_proj.weight",
+      "official_model.attn_layers_s.1.feed_forward.0.bias",
+      "official_model.attn_layers_s.1.feed_forward.0.weight",
+      "official_model.attn_layers_s.1.feed_forward.2.bias",
+      "official_model.attn_layers_s.1.feed_forward.2.weight",
+      "official_model.attn_layers_s.1.ln1.bias",
+      "official_model.attn_layers_s.1.ln1.weight",
+      "official_model.attn_layers_s.1.ln2.bias",
+      "official_model.attn_layers_s.1.ln2.weight",
+      "official_model.attn_layers_t.0.attn.FC_K.bias",
+      "official_model.attn_layers_t.0.attn.FC_K.weight",
+      "official_model.attn_layers_t.0.attn.FC_Q.bias",
+      "official_model.attn_layers_t.0.attn.FC_Q.weight",
+      "official_model.attn_layers_t.0.attn.FC_V.bias",
+      "official_model.attn_layers_t.0.attn.FC_V.weight",
+      "official_model.attn_layers_t.0.attn.out_proj.bias",
+      "official_model.attn_layers_t.0.attn.out_proj.weight",
+      "official_model.attn_layers_t.0.feed_forward.0.bias",
+      "official_model.attn_layers_t.0.feed_forward.0.weight",
+      "official_model.attn_layers_t.0.feed_forward.2.bias",
+      "official_model.attn_layers_t.0.feed_forward.2.weight",
+      "official_model.attn_layers_t.0.ln1.bias",
+      "official_model.attn_layers_t.0.ln1.weight",
+      "official_model.attn_layers_t.0.ln2.bias",
+      "official_model.attn_layers_t.0.ln2.weight",
+      "official_model.attn_layers_t.1.attn.FC_K.bias",
+      "official_model.attn_layers_t.1.attn.FC_K.weight",
+      "official_model.attn_layers_t.1.attn.FC_Q.bias",
+      "official_model.attn_layers_t.1.attn.FC_Q.weight",
+      "official_model.attn_layers_t.1.attn.FC_V.bias",
+      "official_model.attn_layers_t.1.attn.FC_V.weight",
+      "official_model.attn_layers_t.1.attn.out_proj.bias",
+      "official_model.attn_layers_t.1.attn.out_proj.weight",
+      "official_model.attn_layers_t.1.feed_forward.0.bias",
+      "official_model.attn_layers_t.1.feed_forward.0.weight",
+      "official_model.attn_layers_t.1.feed_forward.2.bias",
+      "official_model.attn_layers_t.1.feed_forward.2.weight",
+      "official_model.attn_layers_t.1.ln1.bias",
+      "official_model.attn_layers_t.1.ln1.weight",
+      "official_model.attn_layers_t.1.ln2.bias",
+      "official_model.attn_layers_t.1.ln2.weight",
+      "official_model.dow_embedding.weight",
+      "official_model.input_proj.bias",
+      "official_model.input_proj.weight",
+      "official_model.output_proj.bias",
+      "official_model.output_proj.weight",
+      "official_model.tod_embedding.weight"
+    ],
+    "city_specific_parameters": [
+      "official_model.adaptive_embedding",
+      "official_model.node_emb"
+    ],
+    "buffers_not_shared": [],
+    "unclassified_parameters": [],
+    "city_specific_parameter_count": 81480
+  },
+  "best_pretrain_epoch": 1,
+  "actual_pretrain_epochs": 1,
+  "best_finetune_epoch": 1,
+  "actual_finetune_epochs": 1,
+  "best_target_val_mae": 41.67338562011719,
+  "validation": [
+    {
+      "model": "STAEformer",
+      "training_mode": "transfer",
+      "best_checkpoint": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\models\\STAEformer\\outputs\\STAEFORMER_4P_FORMAL_SEED2026\\checkpoints\\finetune_best_model.pth",
+      "beijing_test_used": false,
+      "validation_windows": 8,
+      "pollutant": "PM2.5",
+      "MAE": 43.94864273071289,
+      "RMSE": 52.36463928222656,
+      "MAPE": 77.69062805175781,
+      "R2": -2.3331811449438846
+    },
+    {
+      "model": "STAEformer",
+      "training_mode": "transfer",
+      "best_checkpoint": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\models\\STAEformer\\outputs\\STAEFORMER_4P_FORMAL_SEED2026\\checkpoints\\finetune_best_model.pth",
+      "beijing_test_used": false,
+      "validation_windows": 8,
+      "pollutant": "PM10",
+      "MAE": 33.98448181152344,
+      "RMSE": 42.1234016418457,
+      "MAPE": 55.74833679199219,
+      "R2": -2.010537148532905
+    },
+    {
+      "model": "STAEformer",
+      "training_mode": "transfer",
+      "best_checkpoint": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\models\\STAEformer\\outputs\\STAEFORMER_4P_FORMAL_SEED2026\\checkpoints\\finetune_best_model.pth",
+      "beijing_test_used": false,
+      "validation_windows": 8,
+      "pollutant": "O3",
+      "MAE": 52.59749221801758,
+      "RMSE": 62.221038818359375,
+      "MAPE": 331.8871154785156,
+      "R2": -0.4817380127409372
+    },
+    {
+      "model": "STAEformer",
+      "training_mode": "transfer",
+      "best_checkpoint": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\models\\STAEformer\\outputs\\STAEFORMER_4P_FORMAL_SEED2026\\checkpoints\\finetune_best_model.pth",
+      "beijing_test_used": false,
+      "validation_windows": 8,
+      "pollutant": "NO2",
+      "MAE": 36.16292953491211,
+      "RMSE": 41.498836517333984,
+      "MAPE": 205.131103515625,
+      "R2": -3.8119834807391193
+    },
+    {
+      "model": "STAEformer",
+      "training_mode": "transfer",
+      "best_checkpoint": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\models\\STAEformer\\outputs\\STAEFORMER_4P_FORMAL_SEED2026\\checkpoints\\finetune_best_model.pth",
+      "beijing_test_used": false,
+      "validation_windows": 8,
+      "pollutant": "AVG",
+      "MAE": 41.67338562011719,
+      "RMSE": 50.27436828613281,
+      "MAPE": 167.61428833007812,
+      "R2": -0.798049602594884
+    }
+  ],
+  "canonical_evidence": {
+    "model": "staeformer",
+    "manifest_path": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\framework\\canonical_mainmodel_split_manifest.json",
+    "manifest_hash": "f64f1dce2b9f6344ecb39962d18f4bc47909188e403cc28ca4c3ba32aac84306",
+    "scaler_path": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\framework\\canonical_mainmodel_scaler.npz",
+    "scaler_hash": "008a496c1c683baece1ab4e9736c321e55c6c1cb6f73e5175175a4dacdabdb09",
+    "feature_schema_hash": "a8794672ca52a2a81813a579352ef3aeec4c49b204c7499990823a8f62ff50a7",
+    "station_order_hash": "5dfa2bd21ef42dfe82a9b32b211f3974310110efcec6dc4a67a306fb08890e43",
+    "actual_train_timestamp_hash": "a4ae86a3a25e0e2234bec7dbab53a38d4abfa5bf95396b4d828e8a79927b17cc",
+    "actual_val_timestamp_hash": "c7be864e5fb0d0b4759e123a2ac8f77215efbc2a2d6b49df308ea0e97073ff81",
+    "actual_test_timestamp_hash": "b189ea8b04aac8c1ae174065b57cd927b0816c7e5cc6a3c70fffe69c374ec141",
+    "actual_window_counts": {
+      "宜宾": {
+        "source_train": 5785,
+        "source_val": 673,
+        "source_test_not_used": 2161
+      },
+      "伦敦": {
+        "source_train": 5785,
+        "source_val": 673,
+        "source_test_not_used": 2161
+      },
+      "武汉": {
+        "source_train": 5784,
+        "source_val": 673,
+        "source_test_not_used": 2161
+      },
+      "北京": {
+        "target_train": 5785,
+        "target_val": 673,
+        "target_test": 2161
+      }
+    },
+    "actual_feature_order": [
+      "PM2.5",
+      "PM10",
+      "O3",
+      "NO2",
+      "Pressure",
+      "Temperature",
+      "Humidity",
+      "Wind_dir",
+      "Wind_speed",
+      "era5_tp_mm",
+      "era5_rh",
+      "era5_u10",
+      "era5_v10"
+    ],
+    "actual_station_order": {
+      "宜宾": [
+        "宜宾四中",
+        "市委",
+        "市政府",
+        "白酒学院",
+        "黄金嘴"
+      ],
+      "伦敦": [
+        "BL0",
+        "BX1",
+        "CD1",
+        "CD9",
+        "CR8",
+        "CT2",
+        "CT3",
+        "GB0",
+        "GN0",
+        "GN3",
+        "GR4",
+        "GR9",
+        "HR1",
+        "HV1",
+        "KC1",
+        "LH0",
+        "LW2",
+        "MY7",
+        "RB7",
+        "ST5",
+        "TD5",
+        "TH4"
+      ],
+      "武汉": [
+        "蔡甸区汉阳大街站",
+        "沉湖七壕(对照点)",
+        "东湖梨园",
+        "东西湖区环湖路站",
+        "沌口新区",
+        "汉口花桥",
+        "汉口江滩",
+        "汉南区纱帽正街站",
+        "汉阳月湖",
+        "洪山区鲁磨路站",
+        "化工区化工大道站",
+        "黄陂区黄陂大道站",
+        "江汉区大兴路站",
+        "江汉区后襄河南路站",
+        "江夏区纸坊大街站",
+        "民族大道182号",
+        "硚口区解放大道站",
+        "青山钢花",
+        "吴家山",
+        "武昌紫阳",
+        "新洲区红旗街站"
+      ],
+      "北京": [
+        "aotizhongxin_aq",
+        "badaling_aq",
+        "beibuxinqu_aq",
+        "daxing_aq",
+        "dingling_aq",
+        "donggaocun_aq",
+        "dongsi_aq",
+        "dongsihuan_aq",
+        "fangshan_aq",
+        "fengtaihuayuan_aq",
+        "guanyuan_aq",
+        "gucheng_aq",
+        "huairou_aq",
+        "liulihe_aq",
+        "mentougou_aq",
+        "miyun_aq",
+        "miyunshuiku_aq",
+        "nansanhuan_aq",
+        "nongzhanguan_aq",
+        "pingchang_aq",
+        "pinggu_aq",
+        "qianmen_aq",
+        "shunyi_aq",
+        "tiantan_aq",
+        "tongzhou_aq",
+        "wanliu_aq",
+        "wanshouxigong_aq",
+        "xizhimenbei_aq",
+        "yanqin_aq",
+        "yizhuang_aq",
+        "yongdingmennei_aq",
+        "yongledian_aq",
+        "yufa_aq",
+        "yungang_aq",
+        "zhiwuyuan_aq"
+      ]
+    },
+    "scaler_fit_called": false,
+    "private_split_logic_called": false,
+    "preflight_pass": true,
+    "preflight_report": {
+      "protocol": "canonical_mainmodel",
+      "passed": true,
+      "files": {
+        "split_manifest": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\framework\\canonical_mainmodel_split_manifest.json",
+        "scaler": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\framework\\canonical_mainmodel_scaler.npz",
+        "scaler_metadata": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\framework\\canonical_mainmodel_scaler_metadata.json",
+        "feature_schema": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\framework\\canonical_mainmodel_feature_schema.json",
+        "station_order": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\framework\\canonical_mainmodel_station_order.json"
+      },
+      "file_hashes": {
+        "split_manifest": "f64f1dce2b9f6344ecb39962d18f4bc47909188e403cc28ca4c3ba32aac84306",
+        "scaler": "008a496c1c683baece1ab4e9736c321e55c6c1cb6f73e5175175a4dacdabdb09",
+        "scaler_metadata": "f9d66afae6c0a4142a7f4b2e50321b744c96bc8090bac941164d051dd3e58169",
+        "feature_schema": "a8794672ca52a2a81813a579352ef3aeec4c49b204c7499990823a8f62ff50a7",
+        "station_order": "5dfa2bd21ef42dfe82a9b32b211f3974310110efcec6dc4a67a306fb08890e43"
+      },
+      "checks": [
+        {
+          "check": "宜宾_exists",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "宜宾_source_train_year_months",
+          "passed": true,
+          "detail": {
+            "actual": [
+              "2021-01",
+              "2021-02",
+              "2021-03",
+              "2021-04",
+              "2021-05",
+              "2021-06",
+              "2021-07",
+              "2021-08"
+            ],
+            "expected": [
+              "2021-01",
+              "2021-02",
+              "2021-03",
+              "2021-04",
+              "2021-05",
+              "2021-06",
+              "2021-07",
+              "2021-08"
+            ]
+          }
+        },
+        {
+          "check": "宜宾_source_val_year_months",
+          "passed": true,
+          "detail": {
+            "actual": [
+              "2021-09"
+            ],
+            "expected": [
+              "2021-09"
+            ]
+          }
+        },
+        {
+          "check": "宜宾_source_test_not_used_year_months",
+          "passed": true,
+          "detail": {
+            "actual": [
+              "2021-10",
+              "2021-11",
+              "2021-12"
+            ],
+            "expected": [
+              "2021-10",
+              "2021-11",
+              "2021-12"
+            ]
+          }
+        },
+        {
+          "check": "伦敦_exists",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "伦敦_source_train_year_months",
+          "passed": true,
+          "detail": {
+            "actual": [
+              "2017-01",
+              "2017-02",
+              "2017-03",
+              "2017-04",
+              "2017-05",
+              "2017-06",
+              "2017-07",
+              "2017-08"
+            ],
+            "expected": [
+              "2017-01",
+              "2017-02",
+              "2017-03",
+              "2017-04",
+              "2017-05",
+              "2017-06",
+              "2017-07",
+              "2017-08"
+            ]
+          }
+        },
+        {
+          "check": "伦敦_source_val_year_months",
+          "passed": true,
+          "detail": {
+            "actual": [
+              "2017-09"
+            ],
+            "expected": [
+              "2017-09"
+            ]
+          }
+        },
+        {
+          "check": "伦敦_source_test_not_used_year_months",
+          "passed": true,
+          "detail": {
+            "actual": [
+              "2017-10",
+              "2017-11",
+              "2017-12"
+            ],
+            "expected": [
+              "2017-10",
+              "2017-11",
+              "2017-12"
+            ]
+          }
+        },
+        {
+          "check": "武汉_exists",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "武汉_source_train_year_months",
+          "passed": true,
+          "detail": {
+            "actual": [
+              "2018-01",
+              "2018-02",
+              "2018-03",
+              "2018-04",
+              "2018-05",
+              "2018-06",
+              "2018-07",
+              "2018-08"
+            ],
+            "expected": [
+              "2018-01",
+              "2018-02",
+              "2018-03",
+              "2018-04",
+              "2018-05",
+              "2018-06",
+              "2018-07",
+              "2018-08"
+            ]
+          }
+        },
+        {
+          "check": "武汉_source_val_year_months",
+          "passed": true,
+          "detail": {
+            "actual": [
+              "2018-09"
+            ],
+            "expected": [
+              "2018-09"
+            ]
+          }
+        },
+        {
+          "check": "武汉_source_test_not_used_year_months",
+          "passed": true,
+          "detail": {
+            "actual": [
+              "2018-10",
+              "2018-11",
+              "2018-12"
+            ],
+            "expected": [
+              "2018-10",
+              "2018-11",
+              "2018-12"
+            ]
+          }
+        },
+        {
+          "check": "北京_exists",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "北京_target_train_year_months",
+          "passed": true,
+          "detail": {
+            "actual": [
+              "2017-01",
+              "2017-02",
+              "2017-03",
+              "2017-04",
+              "2017-05",
+              "2017-06",
+              "2017-07",
+              "2017-08"
+            ],
+            "expected": [
+              "2017-01",
+              "2017-02",
+              "2017-03",
+              "2017-04",
+              "2017-05",
+              "2017-06",
+              "2017-07",
+              "2017-08"
+            ]
+          }
+        },
+        {
+          "check": "北京_target_val_year_months",
+          "passed": true,
+          "detail": {
+            "actual": [
+              "2017-09"
+            ],
+            "expected": [
+              "2017-09"
+            ]
+          }
+        },
+        {
+          "check": "北京_target_test_year_months",
+          "passed": true,
+          "detail": {
+            "actual": [
+              "2017-10",
+              "2017-11",
+              "2017-12"
+            ],
+            "expected": [
+              "2017-10",
+              "2017-11",
+              "2017-12"
+            ]
+          }
+        },
+        {
+          "check": "beijing_test_valid_window_count",
+          "passed": true,
+          "detail": 2161
+        },
+        {
+          "check": "feature_order",
+          "passed": true,
+          "detail": [
+            "PM2.5",
+            "PM10",
+            "O3",
+            "NO2",
+            "Pressure",
+            "Temperature",
+            "Humidity",
+            "Wind_dir",
+            "Wind_speed",
+            "era5_tp_mm",
+            "era5_rh",
+            "era5_u10",
+            "era5_v10"
+          ]
+        },
+        {
+          "check": "scaler_mean_PM2.5",
+          "passed": true,
+          "detail": {
+            "actual": 28.633041381835938,
+            "expected_approx": 28.633
+          }
+        },
+        {
+          "check": "scaler_mean_PM10",
+          "passed": true,
+          "detail": {
+            "actual": 47.26251220703125,
+            "expected_approx": 47.2625
+          }
+        },
+        {
+          "check": "scaler_mean_O3",
+          "passed": true,
+          "detail": {
+            "actual": 46.85313415527344,
+            "expected_approx": 46.8531
+          }
+        },
+        {
+          "check": "scaler_mean_NO2",
+          "passed": true,
+          "detail": {
+            "actual": 37.62306594848633,
+            "expected_approx": 37.6231
+          }
+        },
+        {
+          "check": "scaler_std_PM2.5",
+          "passed": true,
+          "detail": {
+            "actual": 27.201343536376953,
+            "expected_approx": 27.2013
+          }
+        },
+        {
+          "check": "scaler_std_PM10",
+          "passed": true,
+          "detail": {
+            "actual": 45.27168273925781,
+            "expected_approx": 45.2717
+          }
+        },
+        {
+          "check": "scaler_std_O3",
+          "passed": true,
+          "detail": {
+            "actual": 37.53804016113281,
+            "expected_approx": 37.538
+          }
+        },
+        {
+          "check": "scaler_std_NO2",
+          "passed": true,
+          "detail": {
+            "actual": 25.092058181762695,
+            "expected_approx": 25.0921
+          }
+        },
+        {
+          "check": "宜宾_station_order_matches_adjacency",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "宜宾_runtime_station_order",
+          "passed": true,
+          "detail": {
+            "actual_first10": [
+              "宜宾四中",
+              "市委",
+              "市政府",
+              "白酒学院",
+              "黄金嘴"
+            ],
+            "expected_first10": [
+              "宜宾四中",
+              "市委",
+              "市政府",
+              "白酒学院",
+              "黄金嘴"
+            ]
+          }
+        },
+        {
+          "check": "伦敦_station_order_matches_adjacency",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "伦敦_runtime_station_order",
+          "passed": true,
+          "detail": {
+            "actual_first10": [
+              "BL0",
+              "BX1",
+              "CD1",
+              "CD9",
+              "CR8",
+              "CT2",
+              "CT3",
+              "GB0",
+              "GN0",
+              "GN3"
+            ],
+            "expected_first10": [
+              "BL0",
+              "BX1",
+              "CD1",
+              "CD9",
+              "CR8",
+              "CT2",
+              "CT3",
+              "GB0",
+              "GN0",
+              "GN3"
+            ]
+          }
+        },
+        {
+          "check": "武汉_station_order_matches_adjacency",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "武汉_runtime_station_order",
+          "passed": true,
+          "detail": {
+            "actual_first10": [
+              "蔡甸区汉阳大街站",
+              "沉湖七壕(对照点)",
+              "东湖梨园",
+              "东西湖区环湖路站",
+              "沌口新区",
+              "汉口花桥",
+              "汉口江滩",
+              "汉南区纱帽正街站",
+              "汉阳月湖",
+              "洪山区鲁磨路站"
+            ],
+            "expected_first10": [
+              "蔡甸区汉阳大街站",
+              "沉湖七壕(对照点)",
+              "东湖梨园",
+              "东西湖区环湖路站",
+              "沌口新区",
+              "汉口花桥",
+              "汉口江滩",
+              "汉南区纱帽正街站",
+              "汉阳月湖",
+              "洪山区鲁磨路站"
+            ]
+          }
+        },
+        {
+          "check": "北京_station_order_matches_adjacency",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "北京_runtime_station_order",
+          "passed": true,
+          "detail": {
+            "actual_first10": [
+              "aotizhongxin_aq",
+              "badaling_aq",
+              "beibuxinqu_aq",
+              "daxing_aq",
+              "dingling_aq",
+              "donggaocun_aq",
+              "dongsi_aq",
+              "dongsihuan_aq",
+              "fangshan_aq",
+              "fengtaihuayuan_aq"
+            ],
+            "expected_first10": [
+              "aotizhongxin_aq",
+              "badaling_aq",
+              "beibuxinqu_aq",
+              "daxing_aq",
+              "dingling_aq",
+              "donggaocun_aq",
+              "dongsi_aq",
+              "dongsihuan_aq",
+              "fangshan_aq",
+              "fengtaihuayuan_aq"
+            ]
+          }
+        }
+      ]
+    },
+    "formal_stage": "train_validate",
+    "beijing_test_metrics_computed": false,
+    "source_cities": [
+      "宜宾",
+      "伦敦",
+      "武汉"
+    ],
+    "target_city": "北京",
+    "train_split": "1-8",
+    "val_split": "9",
+    "test_split": "10-12",
+    "requested_pretrain_epochs": 50,
+    "actual_pretrain_epochs": 1,
+    "best_pretrain_epoch": 1,
+    "requested_finetune_epochs": 50,
+    "actual_finetune_epochs": 1,
+    "best_finetune_epoch": 1,
+    "best_target_val_mae": 41.67338562011719,
+    "transfer_loaded_shared_parameter_count": 1631688,
+    "city_specific_parameter_count": 81480
+  },
+  "beijing_test_metrics_computed": false
+}

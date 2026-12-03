@@ -1,0 +1,162 @@
+[Config] model=timexer status=supported run_tag=PHASE5_TIMEXER_SEED2026 seed=2026
+[Official Integrity Before] package=TimeXer archive=TimeXer_official.zip source=_official/TimeXer python_files=63 archive_hash=884740c91a264122cef580a4ae6363aa156efbc3d7b2f7d1772d4eb4ea30f65b tree_hash=9bd7bfd4aaa31b67a0889197a2edece44786402acedc40fd39d30dd8ec52571d modified=False
+[Protocol] root=D:\周欣萌的文件\第四篇论文\远程服务器代码\clean_code\对比模型\最优基线
+[Cities] sources=['宜宾', '伦敦', '武汉'] target=北京
+[Features] ['PM2.5', 'PM10', 'O3', 'NO2', 'Pressure', 'Temperature', 'Humidity', 'Wind_dir', 'Wind_speed', 'era5_tp_mm', 'era5_rh', 'era5_u10', 'era5_v10']
+[Normalization] target_norm_strategy=source_global
+[Padding] fixed_nodes=35 fixed_edges=856
+[Data:北京] data_file=D:\周欣萌的文件\第四篇论文\远程服务器代码\clean_code\对比模型\最优基线\data\北京\北京数据_timeseries.xlsx station_file=D:\周欣萌的文件\第四篇论文\远程服务器代码\clean_code\对比模型\最优基线\data\北京\站点信息.xlsx shape=(8760, 35, 13) train=2017-01,2017-02,2017-03,2017-04,2017-05,2017-06,2017-07,2017-08 val=2017-09 test=2017-10,2017-11,2017-12
+[Samples:北京] train=5785 val=673 test=2161
+[Data:宜宾] data_file=D:\周欣萌的文件\第四篇论文\远程服务器代码\clean_code\对比模型\最优基线\data\宜宾\宜宾数据_timeseries.xlsx station_file=D:\周欣萌的文件\第四篇论文\远程服务器代码\clean_code\对比模型\最优基线\data\宜宾\站点信息.xlsx shape=(43824, 5, 13) train=2021-01,2021-02,2021-03,2021-04,2021-05,2021-06,2021-07,2021-08 val=2021-09 test=2021-10,2021-11,2021-12
+[Samples:宜宾] train=5785 val=673 test=2161
+[Data:伦敦] data_file=D:\周欣萌的文件\第四篇论文\远程服务器代码\clean_code\对比模型\最优基线\data\伦敦\伦敦数据_timeseries.xlsx station_file=D:\周欣萌的文件\第四篇论文\远程服务器代码\clean_code\对比模型\最优基线\data\伦敦\站点信息.xlsx shape=(8760, 22, 13) train=2017-01,2017-02,2017-03,2017-04,2017-05,2017-06,2017-07,2017-08 val=2017-09 test=2017-10,2017-11,2017-12
+[Samples:伦敦] train=5785 val=673 test=2161
+[Data:武汉] data_file=D:\周欣萌的文件\第四篇论文\远程服务器代码\clean_code\对比模型\最优基线\data\武汉\武汉数据_timeseries.xlsx station_file=D:\周欣萌的文件\第四篇论文\远程服务器代码\clean_code\对比模型\最优基线\data\武汉\站点信息.xlsx shape=(8760, 21, 13) train=2018-01,2018-02,2018-03,2018-04,2018-05,2018-06,2018-07,2018-08 val=2018-09 test=2018-10,2018-11,2018-12
+[Samples:武汉] train=5784 val=673 test=2161
+[Model Origin] {
+  "official_class_module": "models.TimeXer",
+  "official_class_name": "Model",
+  "official_source_file": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\aligned_baselines\\_official\\TimeXer\\models\\TimeXer.py",
+  "adapter_class": "TimeXerAdapter",
+  "official_parameters": 210904,
+  "adapter_parameter_names": [],
+  "state_dict_keys_head": [
+    "model.en_embedding.glb_token",
+    "model.en_embedding.value_embedding.weight",
+    "model.en_embedding.position_embedding.pe",
+    "model.ex_embedding.value_embedding.weight",
+    "model.ex_embedding.value_embedding.bias",
+    "model.encoder.layers.0.self_attention.query_projection.weight",
+    "model.encoder.layers.0.self_attention.query_projection.bias",
+    "model.encoder.layers.0.self_attention.key_projection.weight",
+    "model.encoder.layers.0.self_attention.key_projection.bias",
+    "model.encoder.layers.0.self_attention.value_projection.weight",
+    "model.encoder.layers.0.self_attention.value_projection.bias",
+    "model.encoder.layers.0.self_attention.out_projection.weight",
+    "model.encoder.layers.0.self_attention.out_projection.bias",
+    "model.encoder.layers.0.cross_attention.query_projection.weight",
+    "model.encoder.layers.0.cross_attention.query_projection.bias",
+    "model.encoder.layers.0.cross_attention.key_projection.weight",
+    "model.encoder.layers.0.cross_attention.key_projection.bias",
+    "model.encoder.layers.0.cross_attention.value_projection.weight",
+    "model.encoder.layers.0.cross_attention.value_projection.bias",
+    "model.encoder.layers.0.cross_attention.out_projection.weight"
+  ]
+}
+[Model Params] total=210,904 trainable=210,904 official=210,904
+========== Stage 1: Source-city pretraining ==========
+[Pretrain] Epoch 001/50 | train_total=0.183474 train_prediction=0.183474 (17354)  | val_total=0.143864 val_prediction=0.143864 (2019) 
+[Pretrain] Epoch 002/50 | train_total=0.172981 train_prediction=0.172981 (17354)  | val_total=0.140858 val_prediction=0.140858 (2019) 
+[Pretrain] Epoch 003/50 | train_total=0.170732 train_prediction=0.170732 (17354)  | val_total=0.138856 val_prediction=0.138856 (2019) 
+[Pretrain] Epoch 004/50 | train_total=0.169221 train_prediction=0.169221 (17354)  | val_total=0.137428 val_prediction=0.137428 (2019) 
+[Pretrain] Epoch 005/50 | train_total=0.167990 train_prediction=0.167990 (17354)  | val_total=0.135894 val_prediction=0.135894 (2019) 
+[Pretrain] Epoch 006/50 | train_total=0.166992 train_prediction=0.166992 (17354)  | val_total=0.135245 val_prediction=0.135245 (2019) 
+[Pretrain] Epoch 007/50 | train_total=0.166540 train_prediction=0.166540 (17354)  | val_total=0.134840 val_prediction=0.134840 (2019) 
+[Pretrain] Epoch 008/50 | train_total=0.166042 train_prediction=0.166042 (17354)  | val_total=0.134467 val_prediction=0.134467 (2019) 
+[Pretrain] Epoch 009/50 | train_total=0.165602 train_prediction=0.165602 (17354)  | val_total=0.134250 val_prediction=0.134250 (2019) 
+[Pretrain] Epoch 010/50 | train_total=0.165189 train_prediction=0.165189 (17354)  | val_total=0.133883 val_prediction=0.133883 (2019) 
+[Pretrain] Epoch 011/50 | train_total=0.164979 train_prediction=0.164979 (17354)  | val_total=0.134226 val_prediction=0.134226 (2019) 
+[Pretrain] Epoch 012/50 | train_total=0.164844 train_prediction=0.164844 (17354)  | val_total=0.133866 val_prediction=0.133866 (2019) 
+[Pretrain] Epoch 013/50 | train_total=0.164656 train_prediction=0.164656 (17354)  | val_total=0.134331 val_prediction=0.134331 (2019) 
+[Pretrain] Epoch 014/50 | train_total=0.164362 train_prediction=0.164362 (17354)  | val_total=0.133777 val_prediction=0.133777 (2019) 
+[Pretrain] Epoch 015/50 | train_total=0.164253 train_prediction=0.164253 (17354)  | val_total=0.133404 val_prediction=0.133404 (2019) 
+[Pretrain] Epoch 016/50 | train_total=0.164020 train_prediction=0.164020 (17354)  | val_total=0.133020 val_prediction=0.133020 (2019) 
+[Pretrain] Epoch 017/50 | train_total=0.163795 train_prediction=0.163795 (17354)  | val_total=0.132845 val_prediction=0.132845 (2019) 
+[Pretrain] Epoch 018/50 | train_total=0.163671 train_prediction=0.163671 (17354)  | val_total=0.133489 val_prediction=0.133489 (2019) 
+[Pretrain] Epoch 019/50 | train_total=0.163564 train_prediction=0.163564 (17354)  | val_total=0.132975 val_prediction=0.132975 (2019) 
+[Pretrain] Epoch 020/50 | train_total=0.163517 train_prediction=0.163517 (17354)  | val_total=0.132552 val_prediction=0.132552 (2019) 
+[Pretrain] Epoch 021/50 | train_total=0.163427 train_prediction=0.163427 (17354)  | val_total=0.133142 val_prediction=0.133142 (2019) 
+[Pretrain] Epoch 022/50 | train_total=0.163304 train_prediction=0.163304 (17354)  | val_total=0.132567 val_prediction=0.132567 (2019) 
+[Pretrain] Epoch 023/50 | train_total=0.163143 train_prediction=0.163143 (17354)  | val_total=0.132238 val_prediction=0.132238 (2019) 
+[Pretrain] Epoch 024/50 | train_total=0.163041 train_prediction=0.163041 (17354)  | val_total=0.132490 val_prediction=0.132490 (2019) 
+[Pretrain] Epoch 025/50 | train_total=0.163062 train_prediction=0.163062 (17354)  | val_total=0.132897 val_prediction=0.132897 (2019) 
+[Pretrain] Epoch 026/50 | train_total=0.162931 train_prediction=0.162931 (17354)  | val_total=0.132232 val_prediction=0.132232 (2019) 
+[Pretrain] Epoch 027/50 | train_total=0.162814 train_prediction=0.162814 (17354)  | val_total=0.132223 val_prediction=0.132223 (2019) 
+[Pretrain] Epoch 028/50 | train_total=0.162770 train_prediction=0.162770 (17354)  | val_total=0.132839 val_prediction=0.132839 (2019) 
+[Pretrain] Epoch 029/50 | train_total=0.162764 train_prediction=0.162764 (17354)  | val_total=0.132162 val_prediction=0.132162 (2019) 
+[Pretrain] Epoch 030/50 | train_total=0.162541 train_prediction=0.162541 (17354)  | val_total=0.132433 val_prediction=0.132433 (2019) 
+[Pretrain] Epoch 031/50 | train_total=0.162730 train_prediction=0.162730 (17354)  | val_total=0.132528 val_prediction=0.132528 (2019) 
+[Pretrain] Epoch 032/50 | train_total=0.162542 train_prediction=0.162542 (17354)  | val_total=0.132233 val_prediction=0.132233 (2019) 
+[Pretrain] Epoch 033/50 | train_total=0.162373 train_prediction=0.162373 (17354)  | val_total=0.132027 val_prediction=0.132027 (2019) 
+[Pretrain] Epoch 034/50 | train_total=0.162417 train_prediction=0.162417 (17354)  | val_total=0.131989 val_prediction=0.131989 (2019) 
+[Pretrain] Epoch 035/50 | train_total=0.162393 train_prediction=0.162393 (17354)  | val_total=0.131749 val_prediction=0.131749 (2019) 
+[Pretrain] Epoch 036/50 | train_total=0.162369 train_prediction=0.162369 (17354)  | val_total=0.131676 val_prediction=0.131676 (2019) 
+[Pretrain] Epoch 037/50 | train_total=0.162367 train_prediction=0.162367 (17354)  | val_total=0.132002 val_prediction=0.132002 (2019) 
+[Pretrain] Epoch 038/50 | train_total=0.162252 train_prediction=0.162252 (17354)  | val_total=0.131861 val_prediction=0.131861 (2019) 
+[Pretrain] Epoch 039/50 | train_total=0.162101 train_prediction=0.162101 (17354)  | val_total=0.131641 val_prediction=0.131641 (2019) 
+[Pretrain] Epoch 040/50 | train_total=0.162118 train_prediction=0.162118 (17354)  | val_total=0.131799 val_prediction=0.131799 (2019) 
+[Pretrain] Epoch 041/50 | train_total=0.161976 train_prediction=0.161976 (17354)  | val_total=0.131946 val_prediction=0.131946 (2019) 
+[Pretrain] Epoch 042/50 | train_total=0.162072 train_prediction=0.162072 (17354)  | val_total=0.131475 val_prediction=0.131475 (2019) 
+[Pretrain] Epoch 043/50 | train_total=0.161968 train_prediction=0.161968 (17354)  | val_total=0.131715 val_prediction=0.131715 (2019) 
+[Pretrain] Epoch 044/50 | train_total=0.161927 train_prediction=0.161927 (17354)  | val_total=0.131191 val_prediction=0.131191 (2019) 
+[Pretrain] Epoch 045/50 | train_total=0.161907 train_prediction=0.161907 (17354)  | val_total=0.131548 val_prediction=0.131548 (2019) 
+[Pretrain] Epoch 046/50 | train_total=0.161873 train_prediction=0.161873 (17354)  | val_total=0.131608 val_prediction=0.131608 (2019) 
+[Pretrain] Epoch 047/50 | train_total=0.161877 train_prediction=0.161877 (17354)  | val_total=0.131546 val_prediction=0.131546 (2019) 
+[Pretrain] Epoch 048/50 | train_total=0.161788 train_prediction=0.161788 (17354)  | val_total=0.131311 val_prediction=0.131311 (2019) 
+[Pretrain] Epoch 049/50 | train_total=0.161838 train_prediction=0.161838 (17354)  | val_total=0.131581 val_prediction=0.131581 (2019) 
+[Pretrain] Epoch 050/50 | train_total=0.161813 train_prediction=0.161813 (17354)  | val_total=0.131481 val_prediction=0.131481 (2019) 
+[Pretrain] loaded best checkpoint=D:\周欣萌的文件\第四篇论文\远程服务器代码\clean_code\对比模型\aligned_baselines\results\PHASE5_TIMEXER_SEED2026\timexer\pretrain_best_model.pth
+========== Stage 2: Beijing fine-tuning ==========
+[Finetune Params] mode=all trainable_params=210,904
+[Finetune Params] trainable_names=model.en_embedding.glb_token, model.en_embedding.value_embedding.weight, model.ex_embedding.value_embedding.weight, model.ex_embedding.value_embedding.bias, model.encoder.layers.0.self_attention.query_projection.weight, model.encoder.layers.0.self_attention.query_projection.bias, model.encoder.layers.0.self_attention.key_projection.weight, model.encoder.layers.0.self_attention.key_projection.bias, model.encoder.layers.0.self_attention.value_projection.weight, model.encoder.layers.0.self_attention.value_projection.bias, model.encoder.layers.0.self_attention.out_projection.weight, model.encoder.layers.0.self_attention.out_projection.bias, model.encoder.layers.0.cross_attention.query_projection.weight, model.encoder.layers.0.cross_attention.query_projection.bias, model.encoder.layers.0.cross_attention.key_projection.weight, model.encoder.layers.0.cross_attention.key_projection.bias, model.encoder.layers.0.cross_attention.value_projection.weight, model.encoder.layers.0.cross_attention.value_projection.bias, model.encoder.layers.0.cross_attention.out_projection.weight, model.encoder.layers.0.cross_attention.out_projection.bias, model.encoder.layers.0.conv1.weight, model.encoder.layers.0.conv1.bias, model.encoder.layers.0.conv2.weight, model.encoder.layers.0.conv2.bias, model.encoder.layers.0.norm1.weight, model.encoder.layers.0.norm1.bias, model.encoder.layers.0.norm2.weight, model.encoder.layers.0.norm2.bias, model.encoder.layers.0.norm3.weight, model.encoder.layers.0.norm3.bias, model.encoder.layers.1.self_attention.query_projection.weight, model.encoder.layers.1.self_attention.query_projection.bias, model.encoder.layers.1.self_attention.key_projection.weight, model.encoder.layers.1.self_attention.key_projection.bias, model.encoder.layers.1.self_attention.value_projection.weight, model.encoder.layers.1.self_attention.value_projection.bias, model.encoder.layers.1.self_attention.out_projection.weight, model.encoder.layers.1.self_attention.out_projection.bias, model.encoder.layers.1.cross_attention.query_projection.weight, model.encoder.layers.1.cross_attention.query_projection.bias, model.encoder.layers.1.cross_attention.key_projection.weight, model.encoder.layers.1.cross_attention.key_projection.bias, model.encoder.layers.1.cross_attention.value_projection.weight, model.encoder.layers.1.cross_attention.value_projection.bias, model.encoder.layers.1.cross_attention.out_projection.weight, model.encoder.layers.1.cross_attention.out_projection.bias, model.encoder.layers.1.conv1.weight, model.encoder.layers.1.conv1.bias, model.encoder.layers.1.conv2.weight, model.encoder.layers.1.conv2.bias, model.encoder.layers.1.norm1.weight, model.encoder.layers.1.norm1.bias, model.encoder.layers.1.norm2.weight, model.encoder.layers.1.norm2.bias, model.encoder.layers.1.norm3.weight, model.encoder.layers.1.norm3.bias, model.encoder.layers.2.self_attention.query_projection.weight, model.encoder.layers.2.self_attention.query_projection.bias, model.encoder.layers.2.self_attention.key_projection.weight, model.encoder.layers.2.self_attention.key_projection.bias, model.encoder.layers.2.self_attention.value_projection.weight, model.encoder.layers.2.self_attention.value_projection.bias, model.encoder.layers.2.self_attention.out_projection.weight, model.encoder.layers.2.self_attention.out_projection.bias, model.encoder.layers.2.cross_attention.query_projection.weight, model.encoder.layers.2.cross_attention.query_projection.bias, model.encoder.layers.2.cross_attention.key_projection.weight, model.encoder.layers.2.cross_attention.key_projection.bias, model.encoder.layers.2.cross_attention.value_projection.weight, model.encoder.layers.2.cross_attention.value_projection.bias, model.encoder.layers.2.cross_attention.out_projection.weight, model.encoder.layers.2.cross_attention.out_projection.bias, model.encoder.layers.2.conv1.weight, model.encoder.layers.2.conv1.bias, model.encoder.layers.2.conv2.weight, model.encoder.layers.2.conv2.bias, model.encoder.layers.2.norm1.weight, model.encoder.layers.2.norm1.bias, model.encoder.layers.2.norm2.weight, model.encoder.layers.2.norm2.bias
+[Finetune Params] ... 6 more tensors omitted
+[Finetune] Epoch 001/50 | train_total=0.367710 train_prediction=0.367710 (5785)  | val_total=0.339270 val_prediction=0.339270 (673) 
+[Finetune] Epoch 002/50 | train_total=0.366735 train_prediction=0.366735 (5785)  | val_total=0.339063 val_prediction=0.339063 (673) 
+[Finetune] Epoch 003/50 | train_total=0.366306 train_prediction=0.366306 (5785)  | val_total=0.338484 val_prediction=0.338484 (673) 
+[Finetune] Epoch 004/50 | train_total=0.365847 train_prediction=0.365847 (5785)  | val_total=0.338821 val_prediction=0.338821 (673) 
+[Finetune] Epoch 005/50 | train_total=0.365625 train_prediction=0.365625 (5785)  | val_total=0.338099 val_prediction=0.338099 (673) 
+[Finetune] Epoch 006/50 | train_total=0.365424 train_prediction=0.365424 (5785)  | val_total=0.338784 val_prediction=0.338784 (673) 
+[Finetune] Epoch 007/50 | train_total=0.365078 train_prediction=0.365078 (5785)  | val_total=0.338124 val_prediction=0.338124 (673) 
+[Finetune] Epoch 008/50 | train_total=0.364863 train_prediction=0.364863 (5785)  | val_total=0.338066 val_prediction=0.338066 (673) 
+[Finetune] Epoch 009/50 | train_total=0.364832 train_prediction=0.364832 (5785)  | val_total=0.337784 val_prediction=0.337784 (673) 
+[Finetune] Epoch 010/50 | train_total=0.364593 train_prediction=0.364593 (5785)  | val_total=0.337625 val_prediction=0.337625 (673) 
+[Finetune] Epoch 011/50 | train_total=0.364528 train_prediction=0.364528 (5785)  | val_total=0.337508 val_prediction=0.337508 (673) 
+[Finetune] Epoch 012/50 | train_total=0.364338 train_prediction=0.364338 (5785)  | val_total=0.337662 val_prediction=0.337662 (673) 
+[Finetune] Epoch 013/50 | train_total=0.364148 train_prediction=0.364148 (5785)  | val_total=0.336924 val_prediction=0.336924 (673) 
+[Finetune] Epoch 014/50 | train_total=0.364049 train_prediction=0.364049 (5785)  | val_total=0.337376 val_prediction=0.337376 (673) 
+[Finetune] Epoch 015/50 | train_total=0.363901 train_prediction=0.363901 (5785)  | val_total=0.336949 val_prediction=0.336949 (673) 
+[Finetune] Epoch 016/50 | train_total=0.363729 train_prediction=0.363729 (5785)  | val_total=0.336832 val_prediction=0.336832 (673) 
+[Finetune] Epoch 017/50 | train_total=0.363809 train_prediction=0.363809 (5785)  | val_total=0.336940 val_prediction=0.336940 (673) 
+[Finetune] Epoch 018/50 | train_total=0.363715 train_prediction=0.363715 (5785)  | val_total=0.337144 val_prediction=0.337144 (673) 
+[Finetune] Epoch 019/50 | train_total=0.363594 train_prediction=0.363594 (5785)  | val_total=0.337186 val_prediction=0.337186 (673) 
+[Finetune] Epoch 020/50 | train_total=0.363489 train_prediction=0.363489 (5785)  | val_total=0.336856 val_prediction=0.336856 (673) 
+[Finetune] Epoch 021/50 | train_total=0.363297 train_prediction=0.363297 (5785)  | val_total=0.336264 val_prediction=0.336264 (673) 
+[Finetune] Epoch 022/50 | train_total=0.363206 train_prediction=0.363206 (5785)  | val_total=0.336408 val_prediction=0.336408 (673) 
+[Finetune] Epoch 023/50 | train_total=0.363143 train_prediction=0.363143 (5785)  | val_total=0.337044 val_prediction=0.337044 (673) 
+[Finetune] Epoch 024/50 | train_total=0.363111 train_prediction=0.363111 (5785)  | val_total=0.336670 val_prediction=0.336670 (673) 
+[Finetune] Epoch 025/50 | train_total=0.363007 train_prediction=0.363007 (5785)  | val_total=0.336260 val_prediction=0.336260 (673) 
+[Finetune] Epoch 026/50 | train_total=0.362866 train_prediction=0.362866 (5785)  | val_total=0.335933 val_prediction=0.335933 (673) 
+[Finetune] Epoch 027/50 | train_total=0.362779 train_prediction=0.362779 (5785)  | val_total=0.336441 val_prediction=0.336441 (673) 
+[Finetune] Epoch 028/50 | train_total=0.362822 train_prediction=0.362822 (5785)  | val_total=0.335849 val_prediction=0.335849 (673) 
+[Finetune] Epoch 029/50 | train_total=0.362690 train_prediction=0.362690 (5785)  | val_total=0.336399 val_prediction=0.336399 (673) 
+[Finetune] Epoch 030/50 | train_total=0.362566 train_prediction=0.362566 (5785)  | val_total=0.336427 val_prediction=0.336427 (673) 
+[Finetune] Epoch 031/50 | train_total=0.362691 train_prediction=0.362691 (5785)  | val_total=0.335946 val_prediction=0.335946 (673) 
+[Finetune] Epoch 032/50 | train_total=0.362544 train_prediction=0.362544 (5785)  | val_total=0.336352 val_prediction=0.336352 (673) 
+[Finetune] Epoch 033/50 | train_total=0.362459 train_prediction=0.362459 (5785)  | val_total=0.336082 val_prediction=0.336082 (673) 
+[Finetune] Epoch 034/50 | train_total=0.362410 train_prediction=0.362410 (5785)  | val_total=0.335659 val_prediction=0.335659 (673) 
+[Finetune] Epoch 035/50 | train_total=0.362483 train_prediction=0.362483 (5785)  | val_total=0.336320 val_prediction=0.336320 (673) 
+[Finetune] Epoch 036/50 | train_total=0.362233 train_prediction=0.362233 (5785)  | val_total=0.335952 val_prediction=0.335952 (673) 
+[Finetune] Epoch 037/50 | train_total=0.362298 train_prediction=0.362298 (5785)  | val_total=0.335897 val_prediction=0.335897 (673) 
+[Finetune] Epoch 038/50 | train_total=0.362188 train_prediction=0.362188 (5785)  | val_total=0.335816 val_prediction=0.335816 (673) 
+[Finetune] Epoch 039/50 | train_total=0.361968 train_prediction=0.361968 (5785)  | val_total=0.335644 val_prediction=0.335644 (673) 
+[Finetune] Epoch 040/50 | train_total=0.361995 train_prediction=0.361995 (5785)  | val_total=0.335681 val_prediction=0.335681 (673) 
+[Finetune] Epoch 041/50 | train_total=0.361921 train_prediction=0.361921 (5785)  | val_total=0.335614 val_prediction=0.335614 (673) 
+[Finetune] Epoch 042/50 | train_total=0.362003 train_prediction=0.362003 (5785)  | val_total=0.335980 val_prediction=0.335980 (673) 
+[Finetune] Epoch 043/50 | train_total=0.361815 train_prediction=0.361815 (5785)  | val_total=0.335556 val_prediction=0.335556 (673) 
+[Finetune] Epoch 044/50 | train_total=0.361848 train_prediction=0.361848 (5785)  | val_total=0.335580 val_prediction=0.335580 (673) 
+[Finetune] Epoch 045/50 | train_total=0.361866 train_prediction=0.361866 (5785)  | val_total=0.335391 val_prediction=0.335391 (673) 
+[Finetune] Epoch 046/50 | train_total=0.361721 train_prediction=0.361721 (5785)  | val_total=0.335603 val_prediction=0.335603 (673) 
+[Finetune] Epoch 047/50 | train_total=0.361607 train_prediction=0.361607 (5785)  | val_total=0.335660 val_prediction=0.335660 (673) 
+[Finetune] Epoch 048/50 | train_total=0.361684 train_prediction=0.361684 (5785)  | val_total=0.335540 val_prediction=0.335540 (673) 
+[Finetune] Epoch 049/50 | train_total=0.361697 train_prediction=0.361697 (5785)  | val_total=0.334897 val_prediction=0.334897 (673) 
+[Finetune] Epoch 050/50 | train_total=0.361512 train_prediction=0.361512 (5785)  | val_total=0.335014 val_prediction=0.335014 (673) 
+[Official Integrity After] package=TimeXer archive=TimeXer_official.zip source=_official/TimeXer python_files=63 archive_hash=884740c91a264122cef580a4ae6363aa156efbc3d7b2f7d1772d4eb4ea30f65b tree_hash=9bd7bfd4aaa31b67a0889197a2edece44786402acedc40fd39d30dd8ec52571d modified=False
+[Test Metrics]
+PM2.5: MAE=28.6798, RMSE=42.7841, MAPE=170.24%, R2=0.2963
+PM10: MAE=35.4431, RMSE=50.5974, MAPE=82.81%, R2=0.1863
+O3: MAE=17.4392, RMSE=24.4409, MAPE=240.20%, R2=0.1176
+NO2: MAE=19.9121, RMSE=26.7603, MAPE=90.77%, R2=0.1856
+AVG: MAE=25.3685, RMSE=37.7626, MAPE=146.01%, R2=0.3219
+[Saved] pretrain_best_model=D:\周欣萌的文件\第四篇论文\远程服务器代码\clean_code\对比模型\aligned_baselines\results\PHASE5_TIMEXER_SEED2026\timexer\pretrain_best_model.pth
+[Saved] finetune_best_model=D:\周欣萌的文件\第四篇论文\远程服务器代码\clean_code\对比模型\aligned_baselines\results\PHASE5_TIMEXER_SEED2026\timexer\finetune_best_model.pth
+[Saved] summary=D:\周欣萌的文件\第四篇论文\远程服务器代码\clean_code\对比模型\aligned_baselines\results\PHASE5_TIMEXER_SEED2026\timexer\aligned_summary.csv

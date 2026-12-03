@@ -1,0 +1,15 @@
+{
+  "raw_input_shape": "[B,N,13,24]",
+  "model_input_shape": "[B,N,13,24]",
+  "time_dim_position": "last in aligned adapter input",
+  "node_dim_position": 1,
+  "input_feature_dim_position": 2,
+  "output_pollutant_dim_position": "last in saved predictions [B,N,24,4]",
+  "saved_prediction_shape": [
+    2161,
+    35,
+    24,
+    4
+  ],
+  "reshape_permute_process": "adapter output [B,N,4,24] -> saved/evaluated [B,N,24,4]"
+}

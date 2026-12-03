@@ -1,0 +1,6 @@
+﻿model,training_mode,best_checkpoint,beijing_test_used,validation_windows,pollutant,MAE,RMSE,MAPE,R2
+STAEformer,transfer,D:\周欣萌的文件\第四篇论文\第四篇论文备份\远程服务器代码\clean_code\对比模型\models\STAEformer\outputs\STAEFORMER_4P_FORMAL_SEED2026\checkpoints\finetune_best_model.pth,False,8,PM2.5,43.94864273071289,52.36463928222656,77.69062805175781,-2.3331811449438846
+STAEformer,transfer,D:\周欣萌的文件\第四篇论文\第四篇论文备份\远程服务器代码\clean_code\对比模型\models\STAEformer\outputs\STAEFORMER_4P_FORMAL_SEED2026\checkpoints\finetune_best_model.pth,False,8,PM10,33.98448181152344,42.1234016418457,55.74833679199219,-2.010537148532905
+STAEformer,transfer,D:\周欣萌的文件\第四篇论文\第四篇论文备份\远程服务器代码\clean_code\对比模型\models\STAEformer\outputs\STAEFORMER_4P_FORMAL_SEED2026\checkpoints\finetune_best_model.pth,False,8,O3,52.59749221801758,62.221038818359375,331.8871154785156,-0.4817380127409372
+STAEformer,transfer,D:\周欣萌的文件\第四篇论文\第四篇论文备份\远程服务器代码\clean_code\对比模型\models\STAEformer\outputs\STAEFORMER_4P_FORMAL_SEED2026\checkpoints\finetune_best_model.pth,False,8,NO2,36.16292953491211,41.498836517333984,205.131103515625,-3.8119834807391193
+STAEformer,transfer,D:\周欣萌的文件\第四篇论文\第四篇论文备份\远程服务器代码\clean_code\对比模型\models\STAEformer\outputs\STAEFORMER_4P_FORMAL_SEED2026\checkpoints\finetune_best_model.pth,False,8,AVG,41.67338562011719,50.27436828613281,167.61428833007812,-0.798049602594884

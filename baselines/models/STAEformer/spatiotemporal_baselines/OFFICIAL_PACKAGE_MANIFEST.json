@@ -1,0 +1,38 @@
+[
+  {
+    "model": "AirFormer",
+    "archive": "AirFormer_official.tar.gz",
+    "archive_sha256": "1e71daf36b228ecc6b9667830ad449ea3cad1deaa8e58d3fabdd4f2a46d86644",
+    "extracted_root": "_official/AirFormer",
+    "python_file_count": 20,
+    "source_tree_sha256": "a467cda1486db3c17eca2d36f270d3be2d5e248ab89fcd91693b4f8dc22f4513",
+    "modified": false
+  },
+  {
+    "model": "STAEformer",
+    "archive": "STAEformer_official.zip",
+    "archive_sha256": "31071784977053b18b46fbf4f259c1c8d486d254f76c7bf2ea25835c32df17bc",
+    "extracted_root": "_official/STAEformer",
+    "python_file_count": 5,
+    "source_tree_sha256": "da66dc1ea474535d2f3f6539f0b2af40a3c6d54605f1d65282465f8fbedfc6a9",
+    "modified": false
+  },
+  {
+    "model": "TESTAM",
+    "archive": "TESTAM_official.zip",
+    "archive_sha256": "3c66095c506d739c53f7fea26055b0af564d00ef2526f745d7f7e9bb76ade293",
+    "extracted_root": "_official/TESTAM",
+    "python_file_count": 7,
+    "source_tree_sha256": "541d1774203a8d6c13310da0adcc4ccd27f8a85eab5f8efe300d7f67143973b8",
+    "modified": false
+  },
+  {
+    "model": "STONE",
+    "archive": "STONE_official.zip",
+    "archive_sha256": "ef7cc94666acb0d8a823e090f08c7eabab9568da9e143f6f9649b484e533dd68",
+    "extracted_root": "_official/STONE",
+    "python_file_count": 22,
+    "source_tree_sha256": "39932a0f47491636afd9a40c96e8072d6cee984cf9078f940f420c9f26a4e253",
+    "modified": false
+  }
+]

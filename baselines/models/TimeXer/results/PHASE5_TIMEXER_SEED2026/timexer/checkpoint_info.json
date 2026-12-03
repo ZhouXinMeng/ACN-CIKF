@@ -1,0 +1,12 @@
+{
+  "pretrain_best_model": {
+    "path": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\aligned_baselines\\results\\PHASE5_TIMEXER_SEED2026\\timexer\\pretrain_best_model.pth",
+    "exists": true,
+    "size_bytes": 2161182
+  },
+  "finetune_best_model": {
+    "path": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\aligned_baselines\\results\\PHASE5_TIMEXER_SEED2026\\timexer\\finetune_best_model.pth",
+    "exists": true,
+    "size_bytes": 2161886
+  }
+}

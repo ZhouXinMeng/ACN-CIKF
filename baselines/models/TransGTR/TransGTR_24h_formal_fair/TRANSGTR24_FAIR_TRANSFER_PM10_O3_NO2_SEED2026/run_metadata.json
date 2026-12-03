@@ -1,0 +1,153 @@
+{
+  "config": {
+    "run_tag": "TRANSGTR24_FAIR_TRANSFER_PM10_O3_NO2_SEED2026",
+    "teacher_epochs": 50,
+    "source_epochs": 50,
+    "target_epochs": 50,
+    "patience": 10,
+    "teacher_patience": 10,
+    "source_patience": 10,
+    "pollutants": "PM10,O3,NO2",
+    "batch_size": 128,
+    "seed": 2026,
+    "device": "cuda",
+    "max_batches_per_epoch": 0,
+    "smoke": false
+  },
+  "runtime_env": {
+    "KMP_DUPLICATE_LIB_OK": "TRUE",
+    "OMP_NUM_THREADS": "1"
+  },
+  "canonical_hashes": {
+    "split_manifest": "f64f1dce2b9f6344ecb39962d18f4bc47909188e403cc28ca4c3ba32aac84306",
+    "scaler": "008a496c1c683baece1ab4e9736c321e55c6c1cb6f73e5175175a4dacdabdb09",
+    "scaler_metadata": "f9d66afae6c0a4142a7f4b2e50321b744c96bc8090bac941164d051dd3e58169",
+    "feature_schema": "a8794672ca52a2a81813a579352ef3aeec4c49b204c7499990823a8f62ff50a7",
+    "station_order": "5dfa2bd21ef42dfe82a9b32b211f3974310110efcec6dc4a67a306fb08890e43"
+  },
+  "official_hash_before": {
+    "root": "E:\\周欣萌文件\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\候选新基线模型\\TransGTR-main",
+    "tree_sha256": "d98642c9757229f9ea8af2a1fb38604f755f4342a75e0c406b7ce837bd298db4",
+    "file_count": 9,
+    "files": [
+      {
+        "path": "data_scripts/generate_training_data_METR_LA.py",
+        "sha256": "403defd38dc0570244c2ab1be8b46bb475a6c3d786153d92c3a8fd91ea7f0941"
+      },
+      {
+        "path": "data_scripts/generate_training_data_PEMS-BAY.py",
+        "sha256": "b87653020f31680b15c9e5559b08b885380840442ec6f5c385199f7a97572f90"
+      },
+      {
+        "path": "data_scripts/generate_training_data_PEMSD7M.py",
+        "sha256": "6bbfe1c573d11c1a1f43aeff645af4d115cf9d525978f1108563d66cca1eba54"
+      },
+      {
+        "path": "engine.py",
+        "sha256": "9906b32d2aaf6a536c5f26d6c717446af006f530508cb34d90d709ccf073bbb2"
+      },
+      {
+        "path": "model.py",
+        "sha256": "bb9c701d7811d6e289cfaf91f2c7007b5662baed3e9a4be769d703c47c00fa53"
+      },
+      {
+        "path": "train_distil.py",
+        "sha256": "fc574d79a119f2ff33ef11e1f1d5767a8a240b098589dc10ed8dce83412fc44d"
+      },
+      {
+        "path": "train_forecast.py",
+        "sha256": "b693dc7b8dcaa8bcd755cb1dd75f0b5d86666a3ac759ad2d6be6f59be53733ec"
+      },
+      {
+        "path": "train_tsformer.py",
+        "sha256": "edeb14c5789566ad655e560c8d4f363163e45b1b264aa29e252a3c813bedbc22"
+      },
+      {
+        "path": "util.py",
+        "sha256": "0e67d1e3ac0b075a7f2d2d74dda873e5780d30a877f853555b8a1d31a721aea3"
+      }
+    ]
+  },
+  "official_hash_after": {
+    "root": "E:\\周欣萌文件\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\候选新基线模型\\TransGTR-main",
+    "tree_sha256": "d98642c9757229f9ea8af2a1fb38604f755f4342a75e0c406b7ce837bd298db4",
+    "file_count": 9,
+    "files": [
+      {
+        "path": "data_scripts/generate_training_data_METR_LA.py",
+        "sha256": "403defd38dc0570244c2ab1be8b46bb475a6c3d786153d92c3a8fd91ea7f0941"
+      },
+      {
+        "path": "data_scripts/generate_training_data_PEMS-BAY.py",
+        "sha256": "b87653020f31680b15c9e5559b08b885380840442ec6f5c385199f7a97572f90"
+      },
+      {
+        "path": "data_scripts/generate_training_data_PEMSD7M.py",
+        "sha256": "6bbfe1c573d11c1a1f43aeff645af4d115cf9d525978f1108563d66cca1eba54"
+      },
+      {
+        "path": "engine.py",
+        "sha256": "9906b32d2aaf6a536c5f26d6c717446af006f530508cb34d90d709ccf073bbb2"
+      },
+      {
+        "path": "model.py",
+        "sha256": "bb9c701d7811d6e289cfaf91f2c7007b5662baed3e9a4be769d703c47c00fa53"
+      },
+      {
+        "path": "train_distil.py",
+        "sha256": "fc574d79a119f2ff33ef11e1f1d5767a8a240b098589dc10ed8dce83412fc44d"
+      },
+      {
+        "path": "train_forecast.py",
+        "sha256": "b693dc7b8dcaa8bcd755cb1dd75f0b5d86666a3ac759ad2d6be6f59be53733ec"
+      },
+      {
+        "path": "train_tsformer.py",
+        "sha256": "edeb14c5789566ad655e560c8d4f363163e45b1b264aa29e252a3c813bedbc22"
+      },
+      {
+        "path": "util.py",
+        "sha256": "0e67d1e3ac0b075a7f2d2d74dda873e5780d30a877f853555b8a1d31a721aea3"
+      }
+    ]
+  },
+  "adapted_hash": {
+    "root": "E:\\周欣萌文件\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\候选新基线模型\\TransGTR_24h_adapted",
+    "tree_sha256": "836419789d364be8aa5d0ad50c93590d051b74579b1726d285ad45ebab3c2407",
+    "file_count": 8,
+    "files": [
+      {
+        "path": "__init__.py",
+        "sha256": "57b99994ad4d4a0f2e191f9231bbaed47616dd8be9fbffb1478e9d80e740ab75"
+      },
+      {
+        "path": "formal_fair_train.py",
+        "sha256": "7df4f853b29d3e0c87bba335f487d212c8ab813620a46c8916a240a3c3a88265"
+      },
+      {
+        "path": "step1_pm25_prototype.py",
+        "sha256": "84f459e61f32e13f847b1754daf1b39a4987b28121b1e977473619b3a96f490a"
+      },
+      {
+        "path": "step1c_kernel_adaptation.py",
+        "sha256": "473d44d3f759dadc6efee9180c6397bf824d944a84a4f24aa411240003264c1e"
+      },
+      {
+        "path": "step2_four_pollutants.py",
+        "sha256": "413ed203bebf7d42c7ad8d775357ae8d0cfc1660624bb1d423700b5ef32ae063"
+      },
+      {
+        "path": "step3_one_epoch_smoke.py",
+        "sha256": "4c439c367eb2baef2ffc57b37e056a86537f42f9282bac047f7efece4b059a19"
+      },
+      {
+        "path": "step3d_graph_collapse_diagnostic.py",
+        "sha256": "0f5b1e14ee85da24f41e0f88b8e71fd4e59f07cb1b64ff70c10f54905a47e67c"
+      },
+      {
+        "path": "step3e_topk_graph.py",
+        "sha256": "95c0c2e0e90b4a8818923135562c4e2dc49dab9cb2ece448f8318271907f56ed"
+      }
+    ]
+  }
+}

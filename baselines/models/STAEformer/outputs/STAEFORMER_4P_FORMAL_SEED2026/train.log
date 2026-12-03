@@ -1,0 +1,8 @@
+[Data] loading city datasets; no cross-city node padding is used
+[City:宜宾] nodes=5 train=5785 val=673 test=2161
+[City:伦敦] nodes=22 train=5785 val=673 test=2161
+[City:武汉] nodes=21 train=5784 val=673 test=2161
+[City:北京] nodes=35 train=5785 val=673 test=2161
+[Parameters] shared=70 city_private=['official_model.adaptive_embedding', 'official_model.node_emb']
+[Pretrain] epoch=1 source_val_aggregate=42.556366 city_vals={'宜宾': 37.365455627441406, '伦敦': 40.63913345336914, '武汉': 45.80082702636719}
+[Finetune] epoch=1 target_val_mae=41.673386

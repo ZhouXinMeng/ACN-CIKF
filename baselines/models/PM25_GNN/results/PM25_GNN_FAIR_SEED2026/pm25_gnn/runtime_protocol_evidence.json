@@ -1,0 +1,70 @@
+{
+  "canonical_protocol": "canonical_mainmodel",
+  "input_features": [
+    "PM2.5",
+    "PM10",
+    "O3",
+    "NO2",
+    "Pressure",
+    "Temperature",
+    "Humidity",
+    "Wind_dir",
+    "Wind_speed",
+    "era5_tp_mm",
+    "era5_rh",
+    "era5_u10",
+    "era5_v10"
+  ],
+  "target_pollutants": [
+    "PM2.5",
+    "PM10",
+    "O3",
+    "NO2"
+  ],
+  "pollutant_wise_training": true,
+  "source_pretrain_then_target_finetune": true,
+  "early_stopping": {
+    "enabled": true,
+    "patience": 10,
+    "min_delta": 0.0,
+    "monitor": "validation_loss",
+    "scope": "separate pretrain and finetune stages for each pollutant"
+  },
+  "max_nodes": 35,
+  "max_edges": 1190,
+  "checkpoints": {
+    "PM2.5": {
+      "source_best": "E:\\周欣萌文件\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\PM25_GNN_fair\\results\\PM25_GNN_FAIR_SEED2026\\pm25_gnn\\source_best_PM25.pth",
+      "target_best": "E:\\周欣萌文件\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\PM25_GNN_fair\\results\\PM25_GNN_FAIR_SEED2026\\pm25_gnn\\target_best_PM25.pth",
+      "source_best_val_loss": 0.10264592565769372,
+      "target_best_val_loss": 0.30541131506825603,
+      "source_best_epoch": 23,
+      "target_best_epoch": 13
+    },
+    "PM10": {
+      "source_best": "E:\\周欣萌文件\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\PM25_GNN_fair\\results\\PM25_GNN_FAIR_SEED2026\\pm25_gnn\\source_best_PM10.pth",
+      "target_best": "E:\\周欣萌文件\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\PM25_GNN_fair\\results\\PM25_GNN_FAIR_SEED2026\\pm25_gnn\\target_best_PM10.pth",
+      "source_best_val_loss": 0.09350862870238318,
+      "target_best_val_loss": 0.29037263296371285,
+      "source_best_epoch": 8,
+      "target_best_epoch": 3
+    },
+    "O3": {
+      "source_best": "E:\\周欣萌文件\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\PM25_GNN_fair\\results\\PM25_GNN_FAIR_SEED2026\\pm25_gnn\\source_best_O3.pth",
+      "target_best": "E:\\周欣萌文件\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\PM25_GNN_fair\\results\\PM25_GNN_FAIR_SEED2026\\pm25_gnn\\target_best_O3.pth",
+      "source_best_val_loss": 0.1779563427260218,
+      "target_best_val_loss": 0.22628301555334135,
+      "source_best_epoch": 3,
+      "target_best_epoch": 7
+    },
+    "NO2": {
+      "source_best": "E:\\周欣萌文件\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\PM25_GNN_fair\\results\\PM25_GNN_FAIR_SEED2026\\pm25_gnn\\source_best_NO2.pth",
+      "target_best": "E:\\周欣萌文件\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\PM25_GNN_fair\\results\\PM25_GNN_FAIR_SEED2026\\pm25_gnn\\target_best_NO2.pth",
+      "source_best_val_loss": 0.1693101399108883,
+      "target_best_val_loss": 0.21252842888582585,
+      "source_best_epoch": 3,
+      "target_best_epoch": 42
+    }
+  },
+  "smoke": false
+}

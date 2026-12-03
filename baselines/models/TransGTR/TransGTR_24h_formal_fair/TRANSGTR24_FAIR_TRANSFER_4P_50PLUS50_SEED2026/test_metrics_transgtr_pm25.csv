@@ -1,0 +1,2 @@
+model,pollutant,split,checkpoint,best_epoch,best_validation_R2,windows,MAE,R2,correlation,valid_count,prediction_mean,prediction_std,prediction_min,prediction_max,target_mean,target_std,mean_bias
+TransGTR-24h-Fair,PM2.5,test,候选新基线模型\TransGTR_24h_formal_fair\TRANSGTR24_FAIR_TRANSFER_4P_50PLUS50_SEED2026\target_best_pm25.pt,4,0.25700656778860687,2161,28.98335075378418,0.39002419049037984,0.6558070115017574,1815240,60.87340545654297,34.048500061035156,-14.869579315185547,347.32525634765625,50.68330001831055,51.0018196105957,10.190110206604004

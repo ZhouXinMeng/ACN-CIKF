@@ -1,0 +1,20 @@
+{
+  "model": "TransGTR-24h-Fair",
+  "pollutant": "PM2.5",
+  "split": "test",
+  "checkpoint": "候选新基线模型\\TransGTR_24h_formal_fair\\TRANSGTR24_FAIR_TRANSFER_4P_50PLUS50_SEED2026\\target_best_pm25.pt",
+  "best_epoch": 4,
+  "best_validation_R2": 0.25700656778860687,
+  "windows": 2161,
+  "MAE": 28.98335075378418,
+  "R2": 0.39002419049037984,
+  "correlation": 0.6558070115017574,
+  "valid_count": 1815240,
+  "prediction_mean": 60.87340545654297,
+  "prediction_std": 34.048500061035156,
+  "prediction_min": -14.869579315185547,
+  "prediction_max": 347.32525634765625,
+  "target_mean": 50.68330001831055,
+  "target_std": 51.0018196105957,
+  "mean_bias": 10.190110206604004
+}
