@@ -1,0 +1,37 @@
+# ---------- experiment data (too large for git) ----------
+# data/<city>/ holds the raw city inputs; not tracked.
+data/
+*.xlsx
+*.xls
+*.csv.gz
+
+# ---------- model weights ----------
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+*.safetensors
+
+# ---------- python ----------
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---------- environments ----------
+.env
+.venv/
+venv/
+env/
+
+# ---------- editors / os ----------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- office lock files ----------
+~$*
