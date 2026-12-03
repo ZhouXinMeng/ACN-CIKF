@@ -1,0 +1,95 @@
+{
+  "canonical_protocol": "canonical_mainmodel",
+  "input_features": [
+    "PM2.5",
+    "PM10",
+    "O3",
+    "NO2",
+    "Pressure",
+    "Temperature",
+    "Humidity",
+    "Wind_dir",
+    "Wind_speed",
+    "era5_tp_mm",
+    "era5_rh",
+    "era5_u10",
+    "era5_v10"
+  ],
+  "target_pollutants": [
+    "PM2.5",
+    "PM10",
+    "O3",
+    "NO2"
+  ],
+  "pollutant_wise_training": true,
+  "source_pretrain_then_target_finetune": true,
+  "early_stopping": {
+    "enabled": true,
+    "patience": 5,
+    "min_delta": 0.0,
+    "monitor": "validation_loss",
+    "scope": "separate pretrain and finetune stages for each pollutant"
+  },
+  "max_nodes": 35,
+  "max_edges": 1190,
+  "checkpoints": {
+    "PM2.5": {
+      "source_best": "source_best_PM25.pth",
+      "target_best": "target_best_PM25.pth",
+      "source_best_val_loss": 0.07112246089511447,
+      "target_best_val_loss": 0.36093921959400177,
+      "source_best_epoch": 5,
+      "target_best_epoch": 1
+    },
+    "PM10": {
+      "source_best": "source_best_PM10.pth",
+      "target_best": "target_best_PM10.pth",
+      "source_best_val_loss": 0.07009858368999428,
+      "target_best_val_loss": 0.2819340080022812,
+      "source_best_epoch": 21,
+      "target_best_epoch": 11
+    },
+    "O3": {
+      "source_best": "source_best_O3.pth",
+      "target_best": "target_best_O3.pth",
+      "source_best_val_loss": 0.1314830579277542,
+      "target_best_val_loss": 0.21001105507214865,
+      "source_best_epoch": 15,
+      "target_best_epoch": 3
+    },
+    "NO2": {
+      "source_best": "source_best_NO2.pth",
+      "target_best": "target_best_NO2.pth",
+      "source_best_val_loss": 0.14280249033537176,
+      "target_best_val_loss": 0.21220754832029343,
+      "source_best_epoch": 28,
+      "target_best_epoch": 3
+    }
+  },
+  "adapter_evidence": {
+    "official_source_hashes": {
+      "model.py": "a0073755116ddfe2103b0eba1564dd97db70545463e45a62264cfe6425e9b237",
+      "run_crosstres.py": "3b100dea9673e528a597e457e4098848d75798fda7a3b7faf3c6e28c9a7d19fc",
+      "dgl_available": true,
+      "gat_backend": "dgl"
+    },
+    "protocol_flags": {
+      "target_transfer_node_features": "target_train_split_only",
+      "future_meteorology_used": true,
+      "future_pollutant_truth_used": false,
+      "non_target_future_pollutants": "last_observed_persistence"
+    },
+    "supports_crosstres_transfer": true
+  },
+  "crosstres_transfer": {
+    "enabled": true,
+    "official_stnet_nobn": true,
+    "official_mvgat_fusion_scoring_mmd_edge_discriminator": true,
+    "source_region_weighted_loss": true,
+    "topk": 8,
+    "transfer_loss_weight": 0.02,
+    "mmd_weight": 2.0,
+    "edge_weight": 2.0
+  },
+  "smoke": false
+}
