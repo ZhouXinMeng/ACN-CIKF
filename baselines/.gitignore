@@ -1,0 +1,62 @@
+# ---------- experiment data (too large for git) ----------
+# Per-city inputs (北京/武汉/伦敦/宜宾/...) are not tracked; see repo layout.
+data/
+*.xlsx
+*.xls
+
+# ---------- model weights / prediction arrays ----------
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.pkl
+*.bin
+*.h5
+*.onnx
+*.safetensors
+# the canonical scaler is a small protocol artifact and must be tracked
+!framework/canonical_mainmodel_scaler.npz
+
+# ---------- archives ----------
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.7z
+# official source archives are optional: when present they are hash-checked,
+# otherwise integrity verification falls back to the extracted trees under
+# models/*/_official (which stay in the repo)
+framework/official_archives/
+
+# ---------- python ----------
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# ---------- regenerable caches ----------
+**/cache/
+**/predictions/
+**/checkpoints/
+
+# ---------- environments ----------
+.env
+.venv/
+venv/
+env/
+
+# ---------- editors / os ----------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- training logs (summary csv/json are kept) ----------
+**/train_history.csv

@@ -1,0 +1,29 @@
+# Core dependencies for the comparison models reported in Table 2.
+# The paper used PyTorch 1.12.1 on an NVIDIA RTX 4090 (CUDA 11.x).
+torch>=1.12
+numpy>=1.21
+pandas>=1.3
+scipy>=1.7
+scikit-learn>=1.0
+openpyxl>=3.0
+pyyaml>=6.0
+tqdm>=4.62
+einops>=0.4
+reformer-pytorch>=1.4
+haversine>=2.8
+# The shared graph builder (framework/common/get_adjacency_matrix.py) uses
+# torch_geometric.utils.dense_to_sparse.
+torch-geometric>=2.0
+torch-scatter>=2.0
+
+# Optional backends -------------------------------------------------------
+# CrossTReS: uses the official DGL GATConv when available, otherwise a dense
+# PyTorch fallback (recorded in runtime_protocol_evidence.json).
+# dgl>=1.0
+
+# Only needed by scripts inside the vendored official source trees
+# (models/*/_official/..., never imported by this repository's adapters).
+# statsmodels>=0.13
+# sktime>=0.13
+# metpy>=1.3
+# matplotlib>=3.5
