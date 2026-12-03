@@ -1,0 +1,13 @@
+[
+  {
+    "model": "AirFormer",
+    "archive": "AirFormer_official.tar.gz",
+    "archive_sha256": "1e71daf36b228ecc6b9667830ad449ea3cad1deaa8e58d3fabdd4f2a46d86644",
+    "extracted_root": "spatiotemporal_baselines/_official/AirFormer",
+    "python_file_count": 20,
+    "source_tree_sha256": "df8e5ea29bea573e2f2531172ffd137e17a74b6440362cc0fcd32764b2d05e9a",
+    "official_entry_file": "spatiotemporal_baselines/_official/AirFormer/src/models/airformer.py",
+    "official_entry_file_sha256": "9a55b14bf2a130f33bdf0d0ec2e5f60aee99edcff32cac6e4afa9bc36f37b3ce",
+    "modified": false
+  }
+]

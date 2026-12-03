@@ -1,0 +1,10 @@
+source_cities: ["宜宾", "伦敦", "武汉"]
+target_city: "北京"
+lag: 24
+pre_len: 24
+normalization: source_global
+seed: 2026
+pretrain_epochs: 50
+finetune_epochs: 50
+early_stop_patience: 10
+

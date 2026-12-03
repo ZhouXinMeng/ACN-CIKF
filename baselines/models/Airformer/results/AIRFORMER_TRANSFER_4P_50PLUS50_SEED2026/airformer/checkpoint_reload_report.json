@@ -1,0 +1,8 @@
+{
+  "checkpoint_path": "E:\\周欣萌文件\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\Airformer\\results\\AIRFORMER_TRANSFER_4P_50PLUS50_SEED2026\\airformer\\finetune_best_model.pth",
+  "checkpoint_exists": true,
+  "loaded_before_test": true,
+  "prediction_max_abs_diff": null,
+  "passed": true,
+  "verification_scope": "finetune_best_model_loaded_before_test_evaluate"
+}

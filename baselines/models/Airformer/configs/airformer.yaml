@@ -1,0 +1,13 @@
+status: supported_adapted_multisource_pretrain_finetune
+display_name: AirFormer-Adapted
+training_protocol: official_formula_adapted_4_pollutant_reconstruction
+official_model_class: src.models.airformer.AirFormer
+exact_official_preprocessing: false
+partition_source: paper_reimplementation
+partition_algorithm: centered_8_sector_dartboard
+dartboard: 50_200
+weather_category_mode: constant_available_unknown
+raw_official_input_dim: 17
+model_start_conv_input_dim: 28
+output_dim: 4
+adapted_reconstructed_pollutant_count: 4

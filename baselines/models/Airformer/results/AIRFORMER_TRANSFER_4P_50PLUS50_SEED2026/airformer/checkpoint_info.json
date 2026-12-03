@@ -1,0 +1,12 @@
+{
+  "pretrain_best_model": {
+    "path": "E:\\周欣萌文件\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\Airformer\\results\\AIRFORMER_TRANSFER_4P_50PLUS50_SEED2026\\airformer\\pretrain_best_model.pth",
+    "exists": true,
+    "size_bytes": 4740871
+  },
+  "finetune_best_model": {
+    "path": "E:\\周欣萌文件\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\Airformer\\results\\AIRFORMER_TRANSFER_4P_50PLUS50_SEED2026\\airformer\\finetune_best_model.pth",
+    "exists": true,
+    "size_bytes": 4749495
+  }
+}
