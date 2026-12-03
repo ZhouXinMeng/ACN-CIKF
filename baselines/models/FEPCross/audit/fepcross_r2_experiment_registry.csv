@@ -1,0 +1,5 @@
+﻿experiment,pollutant,mode,completed,output_dir,best_checkpoint
+pm25_transfer,PM2.5,transfer,True,FEPCross\outputs\r2_5plus5_seed2026\pm25_transfer,FEPCross\outputs\r2_5plus5_seed2026\pm25_transfer\checkpoints\target_best_pm25.pt
+pm25_scratch,PM2.5,scratch,True,FEPCross\outputs\r2_5plus5_seed2026\pm25_scratch,FEPCross\outputs\r2_5plus5_seed2026\pm25_scratch\checkpoints\target_best_pm25.pt
+o3_transfer,O3,transfer,True,FEPCross\outputs\r2_5plus5_seed2026\o3_transfer,FEPCross\outputs\r2_5plus5_seed2026\o3_transfer\checkpoints\target_best_o3.pt
+o3_scratch,O3,scratch,True,FEPCross\outputs\r2_5plus5_seed2026\o3_scratch,FEPCross\outputs\r2_5plus5_seed2026\o3_scratch\checkpoints\target_best_o3.pt

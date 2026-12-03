@@ -1,0 +1,2 @@
+﻿check,mptb_state_exists,mptb_current_pollutant,mptb_current_stage,mptb_current_epoch,mptb_stderr_bytes,mptb_new_error_detected,mptb_process_affected
+final_r3_postprocess,True,PM10,source,3,0,False,False

@@ -1,0 +1,5 @@
+﻿after_experiment,mptb_process_alive,mptb_current_pollutant,mptb_current_stage,mptb_current_epoch,mptb_stderr_has_traceback
+pm25_transfer,True,PM2.5,target,15,False
+pm25_scratch,True,PM2.5,target,19,False
+o3_transfer,True,PM10,source,6,False
+o3_scratch,True,PM10,source,10,False

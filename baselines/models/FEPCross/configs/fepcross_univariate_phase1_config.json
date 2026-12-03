@@ -1,0 +1,13 @@
+{
+  "model_display_name": "FEPCross-Univariate",
+  "lag": 24,
+  "pre_len": 24,
+  "input_shape": "[B,N,24,1]",
+  "output_shape": "[B,N,24,1]",
+  "pollutants": ["PM2.5", "PM10", "O3", "NO2"],
+  "seed": 2026,
+  "device_for_phase1": "cpu",
+  "linear_13_to_1_used": false,
+  "joint_four_pollutant_output_used": false,
+  "beijing_test_metrics_computed": false
+}

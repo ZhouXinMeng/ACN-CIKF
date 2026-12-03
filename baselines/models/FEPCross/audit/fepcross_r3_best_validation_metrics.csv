@@ -1,0 +1,9 @@
+﻿pollutant,mode,best_epoch,best_MAE,best_RMSE,best_R2,validation_windows,checkpoint_path,checkpoint_roundtrip_pass,core_mechanism_affects_prediction,beijing_test_metrics_computed
+PM2.5,transfer,4,28.37116241455078,39.64311981201172,0.1289089322090149,673,FEPCross\outputs\r2_5plus5_seed2026\pm25_transfer\checkpoints\target_best_pm25.pt,True,True,False
+PM2.5,scratch,4,28.355098724365234,39.502655029296875,0.13507080078125,673,FEPCross\outputs\r2_5plus5_seed2026\pm25_scratch\checkpoints\target_best_pm25.pt,True,True,False
+PM10,transfer,1,44.976871490478516,61.221656799316406,-0.06746971607208252,673,FEPCross\outputs\r3_pm10_no2_5plus5_seed2026\pm10_transfer\checkpoints\target_best_pm10.pt,True,True,False
+PM10,scratch,1,45.25340270996094,61.514007568359375,-0.07768893241882324,673,FEPCross\outputs\r3_pm10_no2_5plus5_seed2026\pm10_scratch\checkpoints\target_best_pm10.pt,True,True,False
+O3,transfer,5,30.220674514770508,40.07114028930664,0.5341944694519043,673,FEPCross\outputs\r2_5plus5_seed2026\o3_transfer\checkpoints\target_best_o3.pt,True,True,False
+O3,scratch,5,30.375614166259766,40.38595962524414,0.5268465280532837,673,FEPCross\outputs\r2_5plus5_seed2026\o3_scratch\checkpoints\target_best_o3.pt,True,True,False
+NO2,transfer,2,19.086584091186523,27.0289363861084,0.24790692329406738,673,FEPCross\outputs\r3_pm10_no2_5plus5_seed2026\no2_transfer\checkpoints\target_best_no2.pt,True,True,False
+NO2,scratch,1,18.657682418823242,26.131324768066406,0.2970304489135742,673,FEPCross\outputs\r3_pm10_no2_5plus5_seed2026\no2_scratch\checkpoints\target_best_no2.pt,True,True,False

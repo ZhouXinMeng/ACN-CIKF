@@ -1,0 +1,60 @@
+{
+  "source_optimizer_step_smoke_pass": true,
+  "target_optimizer_step_smoke_pass": true,
+  "source_step": {
+    "loss": 1.77277672290802,
+    "parameter_change_l2": 2.9906206304611556,
+    "loss_components": {
+      "time": 1.0187926292419434,
+      "amplitude": 3.423109292984009,
+      "phase": 3.431018352508545,
+      "contrastive": 6.857132911682129,
+      "total": 1.77277672290802
+    }
+  },
+  "target_step": {
+    "loss": 0.8117455840110779,
+    "parameter_change_l2": 1.490596750473007,
+    "prediction_shape": [
+      2,
+      35,
+      24,
+      1
+    ],
+    "backend_embedding_shape": [
+      2,
+      35,
+      24,
+      128
+    ]
+  },
+  "checkpoint_roundtrip_pass": true,
+  "prediction_roundtrip_max_abs_diff": 0.0,
+  "checkpoint_save_info": {
+    "path": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\FEPCross\\outputs\\smoke\\checkpoints\\pm25_source_smoke.pt",
+    "size_bytes": 122754903,
+    "sha256": "419696bad342ef7ec9e2c6bbf91cdc1a3cfa58b709032962387f84c6615e1d2f"
+  },
+  "core_transfer_mechanism_called": true,
+  "core_transfer_mechanism_non_degenerate": true,
+  "core_transfer_mechanism_affects_prediction": true,
+  "core_transfer_gradient_norm": 3.9656261493917824,
+  "core_mechanism_evidence": {
+    "core_module_name": "official FEPCross encoder aggregate embedding into FEPCross_combined momentum/GWN predictor",
+    "combined_calls": 3,
+    "backend_calls": 3,
+    "backend_embedding_shape": [
+      2,
+      35,
+      24,
+      128
+    ],
+    "backend_embedding_std": 0.6407370567321777,
+    "prediction_l1_change_when_core_zeroed": 0.43427127599716187,
+    "prediction_l2_change_when_core_zeroed": 0.49585413932800293,
+    "affects_prediction": true
+  },
+  "canonical_runtime_pass": true,
+  "beijing_test_metrics_computed": false,
+  "smoke_pass": true
+}

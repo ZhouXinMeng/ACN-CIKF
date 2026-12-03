@@ -1,0 +1,50 @@
+{
+  "official_root_existing": {
+    "path": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\crosscity_transfer_baselines\\_official\\FEPCross",
+    "type": "directory",
+    "file_count": 29,
+    "size_bytes": 1057218
+  },
+  "official_root_copied": {
+    "path": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\FEPCross\\_official\\FEPCross",
+    "type": "directory",
+    "file_count": 29,
+    "size_bytes": 1057218
+  },
+  "previous_adapter": {
+    "path": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\crosscity_transfer_baselines\\adapters\\fepcross_adapter.py",
+    "type": "file",
+    "sha256": "ba509e78d0ad6e58289155e29bccbed8176e42b2d26b8de0b6fc1a53ff445fc3",
+    "size_bytes": 19253
+  },
+  "previous_trainer": {
+    "path": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\crosscity_transfer_baselines\\pipelines\\fepcross\\fepcross_trainer.py",
+    "type": "file",
+    "sha256": "9acfd7ee31ce7e340c7df90a7121f12a38595bf1a21de2613751d881c888111f",
+    "size_bytes": 27683
+  },
+  "previous_config": {
+    "path": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\crosscity_transfer_baselines\\configs\\fepcross.yaml",
+    "type": "file",
+    "sha256": "9750526484347e0deff3e5375ee85cc1074878e80f77ba399e75c2788964436e",
+    "size_bytes": 865
+  },
+  "new_runner": {
+    "path": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\FEPCross\\run_fepcross_univariate.py",
+    "type": "file",
+    "sha256": "eb2a9ba21e4ae919d26a66a813185a9b20a2ce0217939e0ebb9c54dc870ade93",
+    "size_bytes": 13785
+  },
+  "new_runtime": {
+    "path": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\FEPCross\\adapted\\model_runtime.py",
+    "type": "file",
+    "sha256": "34e2b95a9f6bc4a91db0111d91f5513791af116608e80df35c2f67bb11f43d30",
+    "size_bytes": 13018
+  },
+  "new_data": {
+    "path": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\FEPCross\\adapted\\canonical_data.py",
+    "type": "file",
+    "sha256": "bbeefa1467adca2c7529f9f355d50100967e41a3a59521ea6f5e111443b340d4",
+    "size_bytes": 5750
+  }
+}

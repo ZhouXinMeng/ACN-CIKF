@@ -1,0 +1,146 @@
+{
+  "PM2.5_transfer": {
+    "best_checkpoint": "FEPCross\\outputs\\r2_5plus5_seed2026\\pm25_transfer\\checkpoints\\target_best_pm25.pt",
+    "best_checkpoint_sha256": "94025f27e8e73e5cbc905a0321753e2258f2ef730ae12fbc9fac033f37b31d80",
+    "roundtrip": {
+      "checkpoint_roundtrip_pass": true,
+      "prediction_roundtrip_max_abs_diff": 0.0,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "checkpoint_evidence": {
+      "source_checkpoint_path": "FEPCross\\outputs\\r2_5plus5_seed2026\\pm25_transfer\\checkpoints\\source_best_pm25.pt",
+      "sha256": "0475566e4012285192ba16be54ff4271788b4e04db8c69b456688d5232cfcb54",
+      "size_bytes": 122710367,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "before_load_hash": "393abd1eb574983d0989a8a6c643ed10e274fdbbb49bbd8dbe07d8b70c18f09d",
+      "after_load_hash": "d048f7eb957acf82603d43e14a26c550374fdf9894bea44609c0aa943f2b7010",
+      "source_saved_hash": "76f23b41e66af0fdae251ba0bb373074a8f063c18df5f61225122f3d81e3f066",
+      "source_checkpoint_loaded": true
+    }
+  },
+  "PM2.5_scratch": {
+    "best_checkpoint": "FEPCross\\outputs\\r2_5plus5_seed2026\\pm25_scratch\\checkpoints\\target_best_pm25.pt",
+    "best_checkpoint_sha256": "348a8a6848242ba4b28a72af7e6808d57aeb04d0267ccf6a9a1a51ab3b380118",
+    "roundtrip": {
+      "checkpoint_roundtrip_pass": true,
+      "prediction_roundtrip_max_abs_diff": 0.0,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "checkpoint_evidence": {
+      "source_checkpoint_loaded": false,
+      "initial_state_hash": "313309760f58a56ded9a9f133301c6626ddb9b65932b080862082313026859e1",
+      "scratch_clean": true
+    }
+  },
+  "PM10_transfer": {
+    "best_checkpoint": "FEPCross\\outputs\\r3_pm10_no2_5plus5_seed2026\\pm10_transfer\\checkpoints\\target_best_pm10.pt",
+    "best_checkpoint_sha256": "c1b6165221a946b0b98f8501732562fcc4f621c8d2406b114d857d307955ae17",
+    "roundtrip": {
+      "checkpoint_roundtrip_pass": true,
+      "prediction_roundtrip_max_abs_diff": 0.0,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "checkpoint_evidence": {
+      "source_checkpoint_path": "FEPCross\\outputs\\r3_pm10_no2_5plus5_seed2026\\pm10_transfer\\checkpoints\\source_best_pm10.pt",
+      "sha256": "5cc954d614218966247d20ac81ea331ca7658f5655622408d1f8315c0abb5d57",
+      "size_bytes": 122710367,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "before_load_hash": "393abd1eb574983d0989a8a6c643ed10e274fdbbb49bbd8dbe07d8b70c18f09d",
+      "after_load_hash": "6e11d14e1db8decdecc9ff0c50fbeb32143377558636880ef5c392b477949932",
+      "source_saved_hash": "21702df8c0119ae1a3709f135fbae68d2f4870215ce73c2a43989fa20f39d01b",
+      "source_checkpoint_loaded": true
+    }
+  },
+  "PM10_scratch": {
+    "best_checkpoint": "FEPCross\\outputs\\r3_pm10_no2_5plus5_seed2026\\pm10_scratch\\checkpoints\\target_best_pm10.pt",
+    "best_checkpoint_sha256": "84454907dfcaf7a22a1e140786ff032b991c2ed0e2b0fabc05592a89c0b77c60",
+    "roundtrip": {
+      "checkpoint_roundtrip_pass": true,
+      "prediction_roundtrip_max_abs_diff": 0.0,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "checkpoint_evidence": {
+      "source_checkpoint_loaded": false,
+      "initial_state_hash": "313309760f58a56ded9a9f133301c6626ddb9b65932b080862082313026859e1",
+      "scratch_clean": true
+    }
+  },
+  "O3_transfer": {
+    "best_checkpoint": "FEPCross\\outputs\\r2_5plus5_seed2026\\o3_transfer\\checkpoints\\target_best_o3.pt",
+    "best_checkpoint_sha256": "b27c6bccbd5c090f2ae6c8052c055ec9c94dfc823e4e4d4ff8fd70d68be6076b",
+    "roundtrip": {
+      "checkpoint_roundtrip_pass": true,
+      "prediction_roundtrip_max_abs_diff": 0.0,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "checkpoint_evidence": {
+      "source_checkpoint_path": "FEPCross\\outputs\\r2_5plus5_seed2026\\o3_transfer\\checkpoints\\source_best_o3.pt",
+      "sha256": "526c0f6d54aeb6919f1235df06f1f3b53afab5ec69ece4c7446173a501ac28b7",
+      "size_bytes": 122710303,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "before_load_hash": "393abd1eb574983d0989a8a6c643ed10e274fdbbb49bbd8dbe07d8b70c18f09d",
+      "after_load_hash": "f9eee8980342029c412b9661470f96677f6eb11506975a0a50349b4dac67712c",
+      "source_saved_hash": "f9eee8980342029c412b9661470f96677f6eb11506975a0a50349b4dac67712c",
+      "source_checkpoint_loaded": true
+    }
+  },
+  "O3_scratch": {
+    "best_checkpoint": "FEPCross\\outputs\\r2_5plus5_seed2026\\o3_scratch\\checkpoints\\target_best_o3.pt",
+    "best_checkpoint_sha256": "045ef680f0c8d1e00bb56f51d5e319be8e71e9a1124d484cc6b212b7cbf2ca41",
+    "roundtrip": {
+      "checkpoint_roundtrip_pass": true,
+      "prediction_roundtrip_max_abs_diff": 0.0,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "checkpoint_evidence": {
+      "source_checkpoint_loaded": false,
+      "initial_state_hash": "313309760f58a56ded9a9f133301c6626ddb9b65932b080862082313026859e1",
+      "scratch_clean": true
+    }
+  },
+  "NO2_transfer": {
+    "best_checkpoint": "FEPCross\\outputs\\r3_pm10_no2_5plus5_seed2026\\no2_transfer\\checkpoints\\target_best_no2.pt",
+    "best_checkpoint_sha256": "debaca271663c4abb9d4525feb334e45133bb16f03c0852c1457963a69846a0e",
+    "roundtrip": {
+      "checkpoint_roundtrip_pass": true,
+      "prediction_roundtrip_max_abs_diff": 0.0,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "checkpoint_evidence": {
+      "source_checkpoint_path": "FEPCross\\outputs\\r3_pm10_no2_5plus5_seed2026\\no2_transfer\\checkpoints\\source_best_no2.pt",
+      "sha256": "13d800fa701d0739744bd0f4f96c6f62587223c2b49f6dfec969b664cd7c3674",
+      "size_bytes": 122710367,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "before_load_hash": "393abd1eb574983d0989a8a6c643ed10e274fdbbb49bbd8dbe07d8b70c18f09d",
+      "after_load_hash": "1aac15045a5801d2868b078438967cf0ff568d48dc1c5ca7d8cdec5c58eac14b",
+      "source_saved_hash": "be01cd55f4c0d8e5aa9527f8bd1bb84244fa88a86817a64b200d91f3df841b92",
+      "source_checkpoint_loaded": true
+    }
+  },
+  "NO2_scratch": {
+    "best_checkpoint": "FEPCross\\outputs\\r3_pm10_no2_5plus5_seed2026\\no2_scratch\\checkpoints\\target_best_no2.pt",
+    "best_checkpoint_sha256": "85d8f659c0762896dc6a17ad6acca34082deee0933c492d49e8f2dccc397ecec",
+    "roundtrip": {
+      "checkpoint_roundtrip_pass": true,
+      "prediction_roundtrip_max_abs_diff": 0.0,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "checkpoint_evidence": {
+      "source_checkpoint_loaded": false,
+      "initial_state_hash": "313309760f58a56ded9a9f133301c6626ddb9b65932b080862082313026859e1",
+      "scratch_clean": true
+    }
+  }
+}
