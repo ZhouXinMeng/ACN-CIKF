@@ -1,0 +1,321 @@
+{
+  "canonical_runtime_pass": true,
+  "canonical_hashes": {
+    "split_manifest": "f64f1dce2b9f6344ecb39962d18f4bc47909188e403cc28ca4c3ba32aac84306",
+    "scaler": "008a496c1c683baece1ab4e9736c321e55c6c1cb6f73e5175175a4dacdabdb09",
+    "scaler_metadata": "f9d66afae6c0a4142a7f4b2e50321b744c96bc8090bac941164d051dd3e58169",
+    "feature_schema": "a8794672ca52a2a81813a579352ef3aeec4c49b204c7499990823a8f62ff50a7",
+    "station_order": "5dfa2bd21ef42dfe82a9b32b211f3974310110efcec6dc4a67a306fb08890e43"
+  },
+  "window_counts": {
+    "宜宾": {
+      "train": 5785,
+      "val": 673,
+      "test": 2161
+    },
+    "伦敦": {
+      "train": 5785,
+      "val": 673,
+      "test": 2161
+    },
+    "武汉": {
+      "train": 5784,
+      "val": 673,
+      "test": 2161
+    },
+    "北京": {
+      "train": 5785,
+      "val": 673,
+      "test": 2161
+    }
+  },
+  "window_counts_pass": true,
+  "scaler_fit_called": false,
+  "private_split_logic_called": false,
+  "beijing_test_loader_windows": 2161,
+  "beijing_test_metrics_computed": true,
+  "model": "fepcross",
+  "display_name": "FEPCross-Official-Fair",
+  "run_tag": "FEPCROSS_OFFICIAL_FAIR_SEED2026",
+  "canonical_protocol_files": {
+    "split_manifest": "f64f1dce2b9f6344ecb39962d18f4bc47909188e403cc28ca4c3ba32aac84306",
+    "scaler": "008a496c1c683baece1ab4e9736c321e55c6c1cb6f73e5175175a4dacdabdb09",
+    "scaler_metadata": "f9d66afae6c0a4142a7f4b2e50321b744c96bc8090bac941164d051dd3e58169",
+    "feature_schema": "a8794672ca52a2a81813a579352ef3aeec4c49b204c7499990823a8f62ff50a7",
+    "station_order": "5dfa2bd21ef42dfe82a9b32b211f3974310110efcec6dc4a67a306fb08890e43"
+  },
+  "official_source_root": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\models\\FEPCross\\_official\\FEPCross",
+  "official_python_tree_sha256_before": "11c10725f992dc9c49f0072692f262af36bf84f769ba1175636ec1c811791167",
+  "official_python_tree_sha256_after": "11c10725f992dc9c49f0072692f262af36bf84f769ba1175636ec1c811791167",
+  "official_source_unchanged": true,
+  "source_cities": [
+    "宜宾",
+    "伦敦",
+    "武汉"
+  ],
+  "target_city": "北京",
+  "source_train_months": "1,2,3,4,5,6,7,8",
+  "source_val_months": "9",
+  "target_train_months": "1,2,3,4,5,6,7,8",
+  "target_val_months": "9",
+  "target_test_months": "10,11,12",
+  "source_global_scaler": {
+    "mean": [
+      28.633041381835938,
+      47.26251220703125,
+      46.85313415527344,
+      37.62306594848633,
+      1006.11767578125,
+      15.65255355834961,
+      77.90174865722656,
+      174.7992401123047,
+      14.744606971740723,
+      0.1278867870569229,
+      77.4460220336914,
+      0.2956558167934418,
+      0.07814189791679382
+    ],
+    "std": [
+      27.201343536376953,
+      45.27168273925781,
+      37.53804016113281,
+      25.092058181762695,
+      16.13604736328125,
+      9.481995582580566,
+      14.585214614868164,
+      100.40349578857422,
+      8.708527565002441,
+      0.4540114402770996,
+      15.283367156982422,
+      2.4741294384002686,
+      2.614179849624634
+    ],
+    "fill_values": [
+      28.633041381835938,
+      47.26251220703125,
+      46.85313415527344,
+      37.62306594848633,
+      1006.11767578125,
+      15.65255355834961,
+      77.90174865722656,
+      174.7992401123047,
+      14.744606971740723,
+      0.1278867870569229,
+      77.4460220336914,
+      0.2956558167934418,
+      0.07814189791679382
+    ],
+    "hash": "197a338b65f7254f388f3a3fabd22c1ec36443664d6b42f2cb82aceb7e1e5f99"
+  },
+  "input_contract": "one pollutant at a time, [B,N,24,1]",
+  "output_contract": "one pollutant at a time, [B,N,24,1]",
+  "future_meteorology_used": false,
+  "future_pollutant_truth_used": false,
+  "future_meteorology_reason": "Official FEPCross/FEPCross_combined has no future-exogenous input branch.",
+  "official_transfer_route": "source frequency reconstruction/contrastive pretrain -> frozen encoder -> target FEPCross_combined/GWN finetune",
+  "validation_checkpoint_selection": true,
+  "test_used_for_checkpoint_selection": false,
+  "test_windows": 32,
+  "test_metrics_computed": true,
+  "smoke": true,
+  "max_train_batches": 1,
+  "max_eval_batches": 1,
+  "early_stopping": {
+    "source_pretrain": {
+      "patience": 5,
+      "monitor": "source validation masked-time reconstruction MAE (real scale)"
+    },
+    "target_finetune": {
+      "patience": 5,
+      "monitor": "Beijing validation MAE (real scale)"
+    }
+  },
+  "checkpoints": {
+    "PM2.5": {
+      "source_best": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\models\\FEPCross\\FEPCross_fair\\results\\FEPCROSS_OFFICIAL_FAIR_SEED2026\\fepcross\\checkpoints\\source_best_pm25.pth",
+      "source_best_sha256": "8376ea3774bf7c3472c6858a3355e05db0facc695f07ecf6d30ed071d622a920",
+      "source_best_epoch": 1,
+      "source_best_validation_reconstruction_mae": 18.289979298909504,
+      "target_best": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\models\\FEPCross\\FEPCross_fair\\results\\FEPCROSS_OFFICIAL_FAIR_SEED2026\\fepcross\\checkpoints\\target_best_pm25.pth",
+      "target_best_sha256": "07b5595a1b1e30fd3ca2b7fed96b2bff9f126cdd169782a818dd59768ad3f852",
+      "target_best_epoch": 1,
+      "target_best_validation_mae": 22.7947940826416,
+      "test_metrics": {
+        "MAE": 24.468843460083008,
+        "RMSE": 26.423675537109375,
+        "R2": -6.433692869996538
+      }
+    },
+    "PM10": {
+      "source_best": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\models\\FEPCross\\FEPCross_fair\\results\\FEPCROSS_OFFICIAL_FAIR_SEED2026\\fepcross\\checkpoints\\source_best_pm10.pth",
+      "source_best_sha256": "391ab325bf0ce0be54301953e9ff41cc37e16f21b616539ce65d5037f20e2016",
+      "source_best_epoch": 1,
+      "source_best_validation_reconstruction_mae": 21.405316670735676,
+      "target_best": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\models\\FEPCross\\FEPCross_fair\\results\\FEPCROSS_OFFICIAL_FAIR_SEED2026\\fepcross\\checkpoints\\target_best_pm10.pth",
+      "target_best_sha256": "fe2bec4862eb64d0cb2f2a7c2ce71338cb687b2c90729848cf270f1dfeb9b14b",
+      "target_best_epoch": 1,
+      "target_best_validation_mae": 26.87531089782715,
+      "test_metrics": {
+        "MAE": 32.709041595458984,
+        "RMSE": 38.13536071777344,
+        "R2": -1.1705943666332552
+      }
+    },
+    "O3": {
+      "source_best": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\models\\FEPCross\\FEPCross_fair\\results\\FEPCROSS_OFFICIAL_FAIR_SEED2026\\fepcross\\checkpoints\\source_best_o3.pth",
+      "source_best_sha256": "e25fe753790a8e07f5d01891bc56188322a570a4f4e8e09b9a9c454a208f24ce",
+      "source_best_epoch": 1,
+      "source_best_validation_reconstruction_mae": 29.064179102579754,
+      "target_best": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\models\\FEPCross\\FEPCross_fair\\results\\FEPCROSS_OFFICIAL_FAIR_SEED2026\\fepcross\\checkpoints\\target_best_o3.pth",
+      "target_best_sha256": "85bc05c932e4dc6beef7c088780f71513fbc1a541b839ca0450ccc6f0fd16bf8",
+      "target_best_epoch": 1,
+      "target_best_validation_mae": 47.752967834472656,
+      "test_metrics": {
+        "MAE": 37.52997970581055,
+        "RMSE": 42.869873046875,
+        "R2": -2.7354207810477074
+      }
+    },
+    "NO2": {
+      "source_best": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\models\\FEPCross\\FEPCross_fair\\results\\FEPCROSS_OFFICIAL_FAIR_SEED2026\\fepcross\\checkpoints\\source_best_no2.pth",
+      "source_best_sha256": "3d1c0f133683839a9249ced78a452416417879b8110ce1184afd9179345c6145",
+      "source_best_epoch": 1,
+      "source_best_validation_reconstruction_mae": 16.68655808766683,
+      "target_best": "D:\\周欣萌的文件\\第四篇论文\\第四篇论文备份\\远程服务器代码\\clean_code\\对比模型\\models\\FEPCross\\FEPCross_fair\\results\\FEPCROSS_OFFICIAL_FAIR_SEED2026\\fepcross\\checkpoints\\target_best_no2.pth",
+      "target_best_sha256": "09afe8509fc2a571bb8ee3c66d1c5234c35433c1262dcc0cb71d0ad40d6252ef",
+      "target_best_epoch": 1,
+      "target_best_validation_mae": 21.38451385498047,
+      "test_metrics": {
+        "MAE": 19.285715103149414,
+        "RMSE": 23.0733699798584,
+        "R2": -0.5985890122583122
+      }
+    }
+  },
+  "adapters": {
+    "PM2.5": {
+      "protocol_flags": {
+        "official_core": "FEPCross + FEPCross_combined + BatchA_patch_gwnet",
+        "official_source_modified": false,
+        "pollutant_wise_univariate": true,
+        "historical_pollutant_only": true,
+        "future_meteorology_supported_by_official_model": false,
+        "future_meteorology_used": false,
+        "future_pollutant_truth_used": false,
+        "official_recent_history_branch": 12,
+        "canonical_history_hours": 24,
+        "canonical_forecast_hours": 24,
+        "adapted_layer": "official Linear(384,12) -> Linear(384,24)",
+        "position_semantics": "canonical timestamps -> official hour-of-week index",
+        "singleton_batch_compatibility": "duplicate B=1 before official squeeze, return first prediction"
+      },
+      "official_source_hashes": {
+        "FEPCross": "7cb3708f596cb8446a5c2c444ad356fcb9c52290fa1dda6d0fe71ba91bab1e41",
+        "FEPCross_combined": "13ed54ca13c4032f38471217b8890db7c7cea6a763db30893be41c42358676fa"
+      },
+      "monitor": {
+        "pretrain_calls": 6,
+        "forecast_calls": 3,
+        "singleton_batch_compat_calls": 0,
+        "future_meteorology_reads": 0,
+        "future_pollutant_reads": 0
+      },
+      "gwn_conv1d_compat_wrappers": 24,
+      "parameters": 12302660,
+      "trainable_parameters": 773793
+    },
+    "PM10": {
+      "protocol_flags": {
+        "official_core": "FEPCross + FEPCross_combined + BatchA_patch_gwnet",
+        "official_source_modified": false,
+        "pollutant_wise_univariate": true,
+        "historical_pollutant_only": true,
+        "future_meteorology_supported_by_official_model": false,
+        "future_meteorology_used": false,
+        "future_pollutant_truth_used": false,
+        "official_recent_history_branch": 12,
+        "canonical_history_hours": 24,
+        "canonical_forecast_hours": 24,
+        "adapted_layer": "official Linear(384,12) -> Linear(384,24)",
+        "position_semantics": "canonical timestamps -> official hour-of-week index",
+        "singleton_batch_compatibility": "duplicate B=1 before official squeeze, return first prediction"
+      },
+      "official_source_hashes": {
+        "FEPCross": "7cb3708f596cb8446a5c2c444ad356fcb9c52290fa1dda6d0fe71ba91bab1e41",
+        "FEPCross_combined": "13ed54ca13c4032f38471217b8890db7c7cea6a763db30893be41c42358676fa"
+      },
+      "monitor": {
+        "pretrain_calls": 6,
+        "forecast_calls": 3,
+        "singleton_batch_compat_calls": 0,
+        "future_meteorology_reads": 0,
+        "future_pollutant_reads": 0
+      },
+      "gwn_conv1d_compat_wrappers": 24,
+      "parameters": 12302660,
+      "trainable_parameters": 773793
+    },
+    "O3": {
+      "protocol_flags": {
+        "official_core": "FEPCross + FEPCross_combined + BatchA_patch_gwnet",
+        "official_source_modified": false,
+        "pollutant_wise_univariate": true,
+        "historical_pollutant_only": true,
+        "future_meteorology_supported_by_official_model": false,
+        "future_meteorology_used": false,
+        "future_pollutant_truth_used": false,
+        "official_recent_history_branch": 12,
+        "canonical_history_hours": 24,
+        "canonical_forecast_hours": 24,
+        "adapted_layer": "official Linear(384,12) -> Linear(384,24)",
+        "position_semantics": "canonical timestamps -> official hour-of-week index",
+        "singleton_batch_compatibility": "duplicate B=1 before official squeeze, return first prediction"
+      },
+      "official_source_hashes": {
+        "FEPCross": "7cb3708f596cb8446a5c2c444ad356fcb9c52290fa1dda6d0fe71ba91bab1e41",
+        "FEPCross_combined": "13ed54ca13c4032f38471217b8890db7c7cea6a763db30893be41c42358676fa"
+      },
+      "monitor": {
+        "pretrain_calls": 6,
+        "forecast_calls": 3,
+        "singleton_batch_compat_calls": 0,
+        "future_meteorology_reads": 0,
+        "future_pollutant_reads": 0
+      },
+      "gwn_conv1d_compat_wrappers": 24,
+      "parameters": 12302660,
+      "trainable_parameters": 773793
+    },
+    "NO2": {
+      "protocol_flags": {
+        "official_core": "FEPCross + FEPCross_combined + BatchA_patch_gwnet",
+        "official_source_modified": false,
+        "pollutant_wise_univariate": true,
+        "historical_pollutant_only": true,
+        "future_meteorology_supported_by_official_model": false,
+        "future_meteorology_used": false,
+        "future_pollutant_truth_used": false,
+        "official_recent_history_branch": 12,
+        "canonical_history_hours": 24,
+        "canonical_forecast_hours": 24,
+        "adapted_layer": "official Linear(384,12) -> Linear(384,24)",
+        "position_semantics": "canonical timestamps -> official hour-of-week index",
+        "singleton_batch_compatibility": "duplicate B=1 before official squeeze, return first prediction"
+      },
+      "official_source_hashes": {
+        "FEPCross": "7cb3708f596cb8446a5c2c444ad356fcb9c52290fa1dda6d0fe71ba91bab1e41",
+        "FEPCross_combined": "13ed54ca13c4032f38471217b8890db7c7cea6a763db30893be41c42358676fa"
+      },
+      "monitor": {
+        "pretrain_calls": 6,
+        "forecast_calls": 3,
+        "singleton_batch_compat_calls": 0,
+        "future_meteorology_reads": 0,
+        "future_pollutant_reads": 0
+      },
+      "gwn_conv1d_compat_wrappers": 24,
+      "parameters": 12302660,
+      "trainable_parameters": 773793
+    }
+  }
+}
