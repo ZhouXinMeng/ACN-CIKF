@@ -1,0 +1,55 @@
+# ---------- experiment data ----------
+data/
+*.xlsx
+*.xls
+*.csv.gz
+
+# ---------- model weights / prediction arrays ----------
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.pkl
+*.bin
+*.h5
+*.onnx
+*.safetensors
+
+# ---------- archives ----------
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.7z
+
+# ---------- python ----------
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# ---------- regenerable caches ----------
+**/cache/
+**/checkpoints/
+
+# ---------- environments ----------
+.env
+.venv/
+venv/
+env/
+
+# ---------- editors / os ----------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- office lock files ----------
+~$*
