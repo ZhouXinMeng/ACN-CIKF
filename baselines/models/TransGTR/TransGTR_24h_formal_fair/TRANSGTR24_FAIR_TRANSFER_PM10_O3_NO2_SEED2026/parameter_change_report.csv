@@ -1,0 +1,10 @@
+pollutant,stage,parameter_change_l2
+PM10,teacher,35.93580150847759
+PM10,source_transfer,34.88298353103069
+PM10,target_adaptation,33.675704759436606
+O3,teacher,18.576524441904887
+O3,source_transfer,45.50334378993608
+O3,target_adaptation,12.833042600914624
+NO2,teacher,16.113240575287517
+NO2,source_transfer,26.31545657742264
+NO2,target_adaptation,18.94713233528643
