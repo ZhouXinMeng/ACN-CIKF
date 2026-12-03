@@ -1,0 +1,62 @@
+{
+  "pm25_transfer": {
+    "core_module_name": "official FEPCross encoder aggregate embedding into FEPCross_combined momentum/GWN predictor",
+    "combined_calls": 1105,
+    "backend_calls": 907,
+    "backend_embedding_shape": [
+      32,
+      35,
+      24,
+      128
+    ],
+    "backend_embedding_std": 0.8564578294754028,
+    "prediction_l1_change_when_core_zeroed": 0.7631608247756958,
+    "prediction_l2_change_when_core_zeroed": 0.7693758010864258,
+    "affects_prediction": true
+  },
+  "pm25_scratch": {
+    "core_module_name": "official FEPCross encoder aggregate embedding into FEPCross_combined momentum/GWN predictor",
+    "combined_calls": 1105,
+    "backend_calls": 907,
+    "backend_embedding_shape": [
+      32,
+      35,
+      24,
+      128
+    ],
+    "backend_embedding_std": 0.8898658752441406,
+    "prediction_l1_change_when_core_zeroed": 0.7595798373222351,
+    "prediction_l2_change_when_core_zeroed": 0.766288161277771,
+    "affects_prediction": true
+  },
+  "o3_transfer": {
+    "core_module_name": "official FEPCross encoder aggregate embedding into FEPCross_combined momentum/GWN predictor",
+    "combined_calls": 1127,
+    "backend_calls": 907,
+    "backend_embedding_shape": [
+      32,
+      35,
+      24,
+      128
+    ],
+    "backend_embedding_std": 0.711765706539154,
+    "prediction_l1_change_when_core_zeroed": 0.14899763464927673,
+    "prediction_l2_change_when_core_zeroed": 0.18549798429012299,
+    "affects_prediction": true
+  },
+  "o3_scratch": {
+    "core_module_name": "official FEPCross encoder aggregate embedding into FEPCross_combined momentum/GWN predictor",
+    "combined_calls": 1127,
+    "backend_calls": 907,
+    "backend_embedding_shape": [
+      32,
+      35,
+      24,
+      128
+    ],
+    "backend_embedding_std": 0.7898758053779602,
+    "prediction_l1_change_when_core_zeroed": 0.16783244907855988,
+    "prediction_l2_change_when_core_zeroed": 0.20783962309360504,
+    "affects_prediction": true
+  }
+}

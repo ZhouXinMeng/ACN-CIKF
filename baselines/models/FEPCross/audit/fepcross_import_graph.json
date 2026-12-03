@@ -1,0 +1,33 @@
+{
+  "FEPCross/run_fepcross_univariate.py": [
+    "FEPCross.adapted.canonical_data",
+    "FEPCross.adapted.checkpoint_io",
+    "FEPCross.adapted.mechanism_monitor",
+    "FEPCross.adapted.metrics",
+    "FEPCross.adapted.model_runtime"
+  ],
+  "FEPCross/adapted/model_runtime.py": [
+    "FEPCross/_official/FEPCross/model/FEPCross_models/FEPCross.py",
+    "FEPCross/_official/FEPCross/model/combined_models/combined_model.py",
+    "official STmodels/GWN layers via copied official sys.path"
+  ],
+  "FEPCross/adapted/canonical_data.py": [
+    "crosscity_transfer_baselines.core.city_loader",
+    "crosscity_transfer_baselines.core.graph_artifacts",
+    "crosscity_transfer_baselines.core.canonical_protocol",
+    "crosscity_transfer_baselines.core.data_protocol"
+  ],
+  "does_not_import": [
+    "crosscity_transfer_baselines.run_mtpb_univariate_formal",
+    "crosscity_transfer_baselines.mtpb_univariate_final",
+    "transfer_baseline_low_accuracy_phase2a_r2_mtpb_univariate_1plus1",
+    "transfer_baseline_low_accuracy_phase2a_r3_mtpb_5plus5"
+  ],
+  "FEPCross/adapted/trainer.py": [
+    "FEPCross.adapted.model_runtime",
+    "FEPCross.adapted.metrics"
+  ],
+  "FEPCross/adapted/validation.py": [
+    "FEPCross.adapted.metrics"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "pm25_transfer": {
+    "source_checkpoint_path": "FEPCross\\outputs\\r2_5plus5_seed2026\\pm25_transfer\\checkpoints\\source_best_pm25.pt",
+    "sha256": "0475566e4012285192ba16be54ff4271788b4e04db8c69b456688d5232cfcb54",
+    "size_bytes": 122710367,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "before_load_hash": "393abd1eb574983d0989a8a6c643ed10e274fdbbb49bbd8dbe07d8b70c18f09d",
+    "after_load_hash": "d048f7eb957acf82603d43e14a26c550374fdf9894bea44609c0aa943f2b7010",
+    "source_saved_hash": "76f23b41e66af0fdae251ba0bb373074a8f063c18df5f61225122f3d81e3f066",
+    "source_checkpoint_loaded": true,
+    "checkpoint_roundtrip_pass": true,
+    "prediction_roundtrip_max_abs_diff": 0.0
+  },
+  "pm25_scratch": {
+    "source_checkpoint_loaded": false,
+    "initial_state_hash": "313309760f58a56ded9a9f133301c6626ddb9b65932b080862082313026859e1",
+    "scratch_clean": true,
+    "checkpoint_roundtrip_pass": true,
+    "prediction_roundtrip_max_abs_diff": 0.0,
+    "missing_keys": [],
+    "unexpected_keys": []
+  },
+  "o3_transfer": {
+    "source_checkpoint_path": "FEPCross\\outputs\\r2_5plus5_seed2026\\o3_transfer\\checkpoints\\source_best_o3.pt",
+    "sha256": "526c0f6d54aeb6919f1235df06f1f3b53afab5ec69ece4c7446173a501ac28b7",
+    "size_bytes": 122710303,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "before_load_hash": "393abd1eb574983d0989a8a6c643ed10e274fdbbb49bbd8dbe07d8b70c18f09d",
+    "after_load_hash": "f9eee8980342029c412b9661470f96677f6eb11506975a0a50349b4dac67712c",
+    "source_saved_hash": "f9eee8980342029c412b9661470f96677f6eb11506975a0a50349b4dac67712c",
+    "source_checkpoint_loaded": true,
+    "checkpoint_roundtrip_pass": true,
+    "prediction_roundtrip_max_abs_diff": 0.0
+  },
+  "o3_scratch": {
+    "source_checkpoint_loaded": false,
+    "initial_state_hash": "313309760f58a56ded9a9f133301c6626ddb9b65932b080862082313026859e1",
+    "scratch_clean": true,
+    "checkpoint_roundtrip_pass": true,
+    "prediction_roundtrip_max_abs_diff": 0.0,
+    "missing_keys": [],
+    "unexpected_keys": []
+  }
+}

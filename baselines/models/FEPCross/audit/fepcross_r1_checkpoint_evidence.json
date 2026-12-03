@@ -1,0 +1,56 @@
+{
+  "pm25_transfer": {
+    "source_checkpoint_path": "FEPCross\\outputs\\r1_1plus1_seed2026\\pm25_transfer\\checkpoints\\source_best_pm25.pt",
+    "sha256": "edef93f0442645fcb7b4ac9b2911ae68344f43af26b4006114de69c3156932da",
+    "size_bytes": 122710303,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "before_load_hash": "9869a49ec5c724e2f58ab19cbea984a55394c282e4ae9b10a9f32bdd7f44f420",
+    "after_load_hash": "e28d1429d5eb33d3bd9540b32d744f2dd1cee06157ac0a949f7e357f06554917",
+    "source_saved_hash": "e28d1429d5eb33d3bd9540b32d744f2dd1cee06157ac0a949f7e357f06554917",
+    "source_checkpoint_loaded": true,
+    "source_save": {
+      "path": "FEPCross\\outputs\\r1_1plus1_seed2026\\pm25_transfer\\checkpoints\\source_best_pm25.pt",
+      "size_bytes": 122710303,
+      "sha256": "edef93f0442645fcb7b4ac9b2911ae68344f43af26b4006114de69c3156932da"
+    },
+    "checkpoint_roundtrip_pass": true,
+    "prediction_roundtrip_max_abs_diff": 0.0
+  },
+  "pm25_scratch": {
+    "source_checkpoint_loaded": false,
+    "initial_state_hash": "313309760f58a56ded9a9f133301c6626ddb9b65932b080862082313026859e1",
+    "scratch_clean": true,
+    "checkpoint_roundtrip_pass": true,
+    "prediction_roundtrip_max_abs_diff": 0.0,
+    "missing_keys": [],
+    "unexpected_keys": []
+  },
+  "o3_transfer": {
+    "source_checkpoint_path": "FEPCross\\outputs\\r1_1plus1_seed2026\\o3_transfer\\checkpoints\\source_best_o3.pt",
+    "sha256": "0fd9679ab6480c453f198d5b4514506585824bdb94eb6fbf3c2bfdf9618f3f38",
+    "size_bytes": 122710303,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "before_load_hash": "9869a49ec5c724e2f58ab19cbea984a55394c282e4ae9b10a9f32bdd7f44f420",
+    "after_load_hash": "f6deba95838211eff87e3bae9ea6e4551f68427f57786083d997c7c2ad4ea3ea",
+    "source_saved_hash": "f6deba95838211eff87e3bae9ea6e4551f68427f57786083d997c7c2ad4ea3ea",
+    "source_checkpoint_loaded": true,
+    "source_save": {
+      "path": "FEPCross\\outputs\\r1_1plus1_seed2026\\o3_transfer\\checkpoints\\source_best_o3.pt",
+      "size_bytes": 122710303,
+      "sha256": "0fd9679ab6480c453f198d5b4514506585824bdb94eb6fbf3c2bfdf9618f3f38"
+    },
+    "checkpoint_roundtrip_pass": true,
+    "prediction_roundtrip_max_abs_diff": 0.0
+  },
+  "o3_scratch": {
+    "source_checkpoint_loaded": false,
+    "initial_state_hash": "313309760f58a56ded9a9f133301c6626ddb9b65932b080862082313026859e1",
+    "scratch_clean": true,
+    "checkpoint_roundtrip_pass": true,
+    "prediction_roundtrip_max_abs_diff": 0.0,
+    "missing_keys": [],
+    "unexpected_keys": []
+  }
+}

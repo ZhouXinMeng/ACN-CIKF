@@ -1,0 +1,24 @@
+{
+  "model_display_name": "FEPCross-Univariate",
+  "official_task_identified_from_code": "spatiotemporal traffic-style forecasting with frequency-domain encoder and GWN combined predictor",
+  "official_core_is_univariate": true,
+  "official_input_contract": "scalar time series is passed as [B,N,T] plus a generated temporal position channel; FFT amplitude/phase are computed along time",
+  "official_output_default": "official combined ST_model fc defaults to 12 steps; adapted univariate wrapper parameterizes only final horizon output to 24",
+  "lag_24_supported_in_wrapper": true,
+  "pre_len_24_supported_by_output_head_parameterization": true,
+  "different_node_counts_supported_by_per_city_combined_context": true,
+  "node_one_to_one_required": false,
+  "requires_adjacency": true,
+  "source_target_transfer_core": "FEPCross encoder embeddings feed FEPCross_combined aggregate, momentum graph and GWN predictor",
+  "target_trainable_policy_phase1": "all parameters trainable in smoke; freeze policy to be locked in later 1+1 if official config requires it",
+  "official_files": {
+    "FEPCross": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\FEPCross\\_official\\FEPCross\\model\\FEPCross_models\\FEPCross.py",
+    "combined": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\FEPCross\\_official\\FEPCross\\model\\combined_models\\combined_model.py"
+  },
+  "compatibility_shims": [
+    "Windows POSIX_FADV_DONTNEED shim for official import",
+    "torchmetrics.functional.pairwise_cosine_similarity shim when torchmetrics is unavailable",
+    "NodeWiseConv1dCompat for official GWN Conv1d over [B,C,N,T] without changing learned weights/formula"
+  ],
+  "univariate_adaptation_feasible": true
+}

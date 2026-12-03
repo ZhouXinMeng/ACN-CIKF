@@ -1,0 +1,7 @@
+﻿pollutant_a,pollutant_b,shared_parameter_object_count,shared_data_ptr_count,shared_storage_count,shared_optimizer_parameter_count,independent
+PM2.5,PM10,0,0,0,0,True
+PM2.5,O3,0,0,0,0,True
+PM2.5,NO2,0,0,0,0,True
+PM10,O3,0,0,0,0,True
+PM10,NO2,0,0,0,0,True
+O3,NO2,0,0,0,0,True

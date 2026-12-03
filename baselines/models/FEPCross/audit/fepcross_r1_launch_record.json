@@ -1,0 +1,13 @@
+{
+  "execution_mode": "foreground_completed_after_windows_background_launcher_failures",
+  "pid": null,
+  "start_method_note": "Start-Process/Popen/cmd detached attempts were blocked by Windows path/encoding/runtime issues; R1 was executed synchronously to completion under the same protocol.",
+  "completion_time": "2026-08-06T17:10:56.594598",
+  "python": "E:\\Anaconda\\envs\\earth2\\python.exe",
+  "script": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\FEPCross\\run_fepcross_univariate.py",
+  "working_directory": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型",
+  "output_dir": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\FEPCross\\outputs\\r1_1plus1_seed2026",
+  "stdout": null,
+  "stderr": null,
+  "beijing_test_metrics_computed": false
+}

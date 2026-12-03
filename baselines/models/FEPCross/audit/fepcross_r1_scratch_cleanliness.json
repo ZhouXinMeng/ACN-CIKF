@@ -1,0 +1,12 @@
+{
+  "pm25_scratch": {
+    "source_checkpoint_loaded": false,
+    "initial_state_hash": "313309760f58a56ded9a9f133301c6626ddb9b65932b080862082313026859e1",
+    "scratch_clean": true
+  },
+  "o3_scratch": {
+    "source_checkpoint_loaded": false,
+    "initial_state_hash": "313309760f58a56ded9a9f133301c6626ddb9b65932b080862082313026859e1",
+    "scratch_clean": true
+  }
+}

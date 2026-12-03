@@ -1,0 +1,14 @@
+{
+  "r1_process_completed": true,
+  "background_process_alive": false,
+  "first_experiment_started": true,
+  "first_optimizer_step_checkpoint": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\FEPCross\\outputs\\r1_1plus1_seed2026\\pm25_transfer\\checkpoints\\source_first_step.pt",
+  "first_checkpoint_exists": true,
+  "all_four_experiments_complete": true,
+  "stderr_traceback_during_final_run": false,
+  "mptb_process_still_alive": true,
+  "mptb_current_pollutant": "PM2.5",
+  "mptb_current_stage": "source",
+  "mptb_current_epoch": 10,
+  "beijing_test_metrics_computed": false
+}

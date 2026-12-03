@@ -1,0 +1,178 @@
+{
+  "status": "ready",
+  "model_display_name": "FEPCross-Univariate",
+  "pollutant_schema_mapping": {
+    "PM2.5": {
+      "feature_index": 0,
+      "target_index": 0,
+      "scaler_mean_index": 0,
+      "scaler_std_index": 0
+    },
+    "PM10": {
+      "feature_index": 1,
+      "target_index": 1,
+      "scaler_mean_index": 1,
+      "scaler_std_index": 1
+    },
+    "O3": {
+      "feature_index": 2,
+      "target_index": 2,
+      "scaler_mean_index": 2,
+      "scaler_std_index": 2
+    },
+    "NO2": {
+      "feature_index": 3,
+      "target_index": 3,
+      "scaler_mean_index": 3,
+      "scaler_std_index": 3
+    }
+  },
+  "canonical_runtime_pass": true,
+  "canonical_hashes": {
+    "split_manifest": "f64f1dce2b9f6344ecb39962d18f4bc47909188e403cc28ca4c3ba32aac84306",
+    "scaler": "008a496c1c683baece1ab4e9736c321e55c6c1cb6f73e5175175a4dacdabdb09",
+    "scaler_metadata": "f9d66afae6c0a4142a7f4b2e50321b744c96bc8090bac941164d051dd3e58169",
+    "feature_schema": "a8794672ca52a2a81813a579352ef3aeec4c49b204c7499990823a8f62ff50a7",
+    "station_order": "5dfa2bd21ef42dfe82a9b32b211f3974310110efcec6dc4a67a306fb08890e43"
+  },
+  "window_counts": {
+    "宜宾": {
+      "train": 5785,
+      "val": 673,
+      "test": 2161
+    },
+    "伦敦": {
+      "train": 5785,
+      "val": 673,
+      "test": 2161
+    },
+    "武汉": {
+      "train": 5784,
+      "val": 673,
+      "test": 2161
+    },
+    "北京": {
+      "train": 5785,
+      "val": 673,
+      "test": 2161
+    }
+  },
+  "window_counts_pass": true,
+  "scaler_fit_called": false,
+  "private_split_logic_called": false,
+  "beijing_test_loader_windows": 2161,
+  "beijing_test_metrics_computed": false,
+  "input_shape_pass": true,
+  "output_shape_pass": true,
+  "linear_13_to_1_used": false,
+  "thirteen_dimensional_input_used": false,
+  "joint_four_pollutant_output_used": false,
+  "four_model_independence_pass": true,
+  "forward_checks": [
+    {
+      "pollutant": "PM2.5",
+      "source_x_shape": [
+        2,
+        5,
+        24,
+        1
+      ],
+      "target_x_shape": [
+        2,
+        35,
+        24,
+        1
+      ],
+      "target_prediction_shape": [
+        2,
+        35,
+        24,
+        1
+      ],
+      "pretrain_embedding_shape": [
+        2,
+        5,
+        32
+      ]
+    },
+    {
+      "pollutant": "PM10",
+      "source_x_shape": [
+        2,
+        5,
+        24,
+        1
+      ],
+      "target_x_shape": [
+        2,
+        35,
+        24,
+        1
+      ],
+      "target_prediction_shape": [
+        2,
+        35,
+        24,
+        1
+      ],
+      "pretrain_embedding_shape": [
+        2,
+        5,
+        32
+      ]
+    },
+    {
+      "pollutant": "O3",
+      "source_x_shape": [
+        2,
+        5,
+        24,
+        1
+      ],
+      "target_x_shape": [
+        2,
+        35,
+        24,
+        1
+      ],
+      "target_prediction_shape": [
+        2,
+        35,
+        24,
+        1
+      ],
+      "pretrain_embedding_shape": [
+        2,
+        5,
+        32
+      ]
+    },
+    {
+      "pollutant": "NO2",
+      "source_x_shape": [
+        2,
+        5,
+        24,
+        1
+      ],
+      "target_x_shape": [
+        2,
+        35,
+        24,
+        1
+      ],
+      "target_prediction_shape": [
+        2,
+        35,
+        24,
+        1
+      ],
+      "pretrain_embedding_shape": [
+        2,
+        5,
+        32
+      ]
+    }
+  ],
+  "dry_run_pass": true
+}

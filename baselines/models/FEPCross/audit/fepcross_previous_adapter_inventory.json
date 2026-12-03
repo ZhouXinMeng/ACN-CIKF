@@ -1,0 +1,12 @@
+{
+  "linear_13_to_1_confirmed": true,
+  "linear_13_to_1_location": "crosscity_transfer_baselines/adapters/fepcross_adapter.py:108, used at lines 199 and 228",
+  "joint_four_pollutant_output_confirmed": true,
+  "joint_output_location": "crosscity_transfer_baselines/adapters/fepcross_adapter.py:92, 102, 176, 350",
+  "optimizer_includes_scalar_projection": true,
+  "previous_adapter_paths": {
+    "previous_adapter": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\crosscity_transfer_baselines\\adapters\\fepcross_adapter.py",
+    "previous_trainer": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\crosscity_transfer_baselines\\pipelines\\fepcross\\fepcross_trainer.py",
+    "previous_config": "D:\\周欣萌的文件\\第四篇论文\\远程服务器代码\\clean_code\\对比模型\\crosscity_transfer_baselines\\configs\\fepcross.yaml"
+  }
+}
