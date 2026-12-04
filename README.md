@@ -73,7 +73,7 @@ ACN-CIKF/
     ├── models/                     TimeFilter, TimeXer, PM25_GNN, Airformer,
     │                               STAEformer, CrossTReS, TransGTR, FEPCross
     ├── framework/                  shared data / training / evaluation code
-    └── README.md / README_EN.md
+    └── README.md
 ```
 
 More details, including every command, are in [`main_model/README.md`](./main_model/README.md) and

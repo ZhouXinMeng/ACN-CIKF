@@ -1,23 +1,24 @@
-# ACN-CIKF 主模型
+# ACN-CIKF main model
 
-本文提出的主模型：**SFB**（共享预测主干）+ **SIRE**（源城市个性化残差专家）+ **TARM**（目标收益驱动的自适应路由）。
+The proposed model: **SFB** (Shared Forecasting Backbone) + **SIRE** (Source-city Individualized
+Residual Experts) + **TARM** (Target-benefit-driven Adaptive Routing Module).
 
-## 文件
+## Files
 
-| 文件 | 作用 |
+| File | Role |
 |---|---|
-| `model_clean.py` | SFB 与 SIRE 主体 |
-| `SpaFEM_Optimized.py` | 空间分支：城市专属 3-NN 图上的图卷积 |
-| `TemFEM.py` | 时间分支：站点内时间轴自注意力 |
-| `VarFEM.py` | 变量分支：污染物维度上的注意力 |
-| `Layers.py` | 三支编码器与可学习融合 |
-| `CrossAttention.py` / `Embedding.py` | 解码器组件 |
-| `dataset_clean.py` / `get_adjacency_matrix.py` | 数据读取、邻接矩阵 |
-| `train_routed_residual.py` | 训练入口 |
+| `model_clean.py` | SFB and SIRE |
+| `SpaFEM_Optimized.py` | spatial branch: graph convolution on the city-specific 3-NN graph |
+| `TemFEM.py` | temporal branch: self-attention along the time axis of each station |
+| `VarFEM.py` | variable branch: attention across the pollutant dimension |
+| `Layers.py` | three parallel branches and their learnable fusion |
+| `CrossAttention.py` / `Embedding.py` | decoder components |
+| `dataset_clean.py` / `get_adjacency_matrix.py` | data loading and adjacency construction |
+| `train_routed_residual.py` | training entry point |
 
-## 运行
+## Run
 
-在 **`main_model/` 目录下**执行：
+Run from inside the **`main_model/`** folder:
 
 ```bash
 python train_routed_residual.py \
@@ -27,30 +28,34 @@ python train_routed_residual.py \
   --batch_size 32 --ft_batch_size 8
 ```
 
-只写 `--run_tag` 也能跑，其余参数默认就是论文中的设置
-（预训练/微调各 50 epoch、batch 32/8、学习率 5e-5/1e-5、dropout 0.5、Huber δ=0.5、seed 2026）。
+Only `--run_tag` is required; every other default matches the paper
+(50 pretraining epochs, 50 fine-tuning epochs, batch 32/8, learning rate 5e-5/1e-5, dropout 0.5,
+Huber δ = 0.5, seed 2026).
 
-运行流程：源城市预训练 → 在北京验证集上做 TARM 留一法路由评估 → 北京微调 → 测试集评估。
+The pipeline is: source-city pretraining → TARM leave-one-out routing evaluation on the Beijing
+validation set → Beijing fine-tuning → test-set evaluation.
 
-## 数据
+## Data
 
-放在本目录下的 `data/<城市>/`：
+The data goes into `data/<city>/` below this folder:
 
 ```
 main_model/data/
-├── 北京/    逐小时数据表 + 站点信息表
+├── 北京/    hourly observation table + station table
 ├── 武汉/
 ├── 伦敦/
 └── 宜宾/
 ```
 
-数据表文件名需含 `timeseries` 或「数据」，站点表文件名需含「站点」或 `station`。
+The observation file name must contain `timeseries` or `数据`, the station file name must contain
+`站点` or `station`.
 
-## 输出
+## Outputs
 
-- 指标汇总：`results/<run_tag>/routed_source_residual_summary.csv`
-- 路由权重：`results/<run_tag>/route_weights_best.csv`、`route_weights_history.csv`
-- 训练日志：`logs/<run_tag>.log`
+- metrics: `results/<run_tag>/routed_source_residual_summary.csv`
+- routing weights: `results/<run_tag>/route_weights_best.csv`, `route_weights_history.csv`
+- training log: `logs/<run_tag>.log`
 
-仓库中已包含 `results/ROUTED_RESIDUAL_NOGATE_HUBER_FULL50_DEFAULT/` 的结果，
-对应论文表 2 中 ACN-CIKF 一行（PM2.5 17.40、PM10 24.35、O3 11.52、NO2 13.33）。
+The results of `results/ROUTED_RESIDUAL_NOGATE_HUBER_FULL50_DEFAULT/` are included in this
+repository; they correspond to the ACN-CIKF row of Table 2
+(PM2.5 17.40, PM10 24.35, O3 11.52, NO2 13.33).
